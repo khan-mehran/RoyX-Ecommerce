@@ -1,0 +1,317 @@
+<!DOCTYPE html>
+<html lang="en" class="">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Shopping Cart — RoyX</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Raleway:wght@300;400;500;600;700;800;900&family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" />
+  <link rel="stylesheet" href="assets/css/main.css" />
+  <link rel="stylesheet" href="assets/css/animations.css" />
+  <script>if(localStorage.getItem('royx-theme')==='light')document.documentElement.classList.add('light-mode');</script>
+</head>
+<body>
+
+<!-- ANNOUNCEMENT BAR -->
+<div class="announcement-bar">
+  <div class="announcement-track">
+    <div class="announcement-inner">
+      <span class="announcement-item">✨ FREE DELIVERY on orders above Rs. 10,000 <span class="sep">|</span> Use Code ROYX20 for 20% OFF ✨</span>
+      <span class="announcement-item">✨ FREE DELIVERY on orders above Rs. 10,000 <span class="sep">|</span> Use Code ROYX20 for 20% OFF ✨</span>
+    </div>
+  </div>
+</div>
+
+<!-- NAVBAR -->
+<nav id="navbar">
+  <div class="container nav-inner">
+    <a href="index.html" class="nav-logo">RoyX</a>
+    <ul class="nav-menu">
+      <li class="nav-item"><a href="index.html" class="nav-link">Home</a></li>
+      <li class="nav-item"><a href="shop.html" class="nav-link">Shop All</a></li>
+      <li class="nav-item"><a href="about.html" class="nav-link">About</a></li>
+    </ul>
+    <div class="nav-actions">
+      <button class="nav-icon-btn" id="theme-toggle">
+        <i class="fas fa-sun theme-icon-sun"></i>
+        <i class="fas fa-moon theme-icon-moon" style="display:none;"></i>
+      </button>
+      <a href="cart.html" class="nav-icon-btn" style="position:relative;color:var(--neon);border-color:var(--border-hover);"><i class="fas fa-shopping-bag"></i><span class="cart-badge">0</span></a>
+      <button class="hamburger"><span></span><span></span><span></span></button>
+    </div>
+  </div>
+</nav>
+
+<div class="mobile-nav-overlay">
+  <a href="index.html" class="mobile-nav-link">Home</a>
+  <a href="shop.html" class="mobile-nav-link">Shop All</a>
+  <a href="about.html" class="mobile-nav-link">About</a>
+  <a href="contact.html" class="mobile-nav-link">Contact</a>
+</div>
+
+<!-- PAGE HEADER -->
+<div style="background:var(--surface);border-bottom:1px solid var(--border);padding:40px 0;">
+  <div class="container">
+    <div style="display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:16px;">
+      <div>
+        <h1 style="font-family:'Playfair Display',serif;font-size:clamp(1.8rem,4vw,2.5rem);font-weight:900;margin-bottom:4px;">Shopping Cart</h1>
+        <div style="font-size:.85rem;color:var(--text-muted);display:flex;align-items:center;gap:8px;">
+          <a href="index.html" style="color:var(--text-muted);">Home</a><span>/</span>
+          <span style="color:var(--text);">Cart</span>
+        </div>
+      </div>
+      <a href="shop.html" class="btn btn-ghost">
+        <i class="fas fa-arrow-left"></i> Continue Shopping
+      </a>
+    </div>
+  </div>
+</div>
+
+<!-- CART CONTENT -->
+<section class="section">
+  <div class="container">
+
+    <!-- EMPTY STATE -->
+    <div class="cart-empty animate-up" id="cart-empty" style="display:none;">
+      <div class="cart-empty-icon">🛍️</div>
+      <h2 style="font-family:'Playfair Display',serif;font-size:1.8rem;font-weight:700;margin-bottom:10px;">Your cart is empty</h2>
+      <p style="color:var(--text-muted);margin-bottom:28px;">Looks like you haven't added anything to your cart yet. Explore our collections and find something you love.</p>
+      <a href="shop.html" class="btn btn-neon btn-lg"><i class="fas fa-shopping-bag"></i> Start Shopping</a>
+    </div>
+
+    <!-- CART LAYOUT -->
+    <div class="cart-layout" id="cart-content">
+
+      <!-- ITEMS TABLE -->
+      <div>
+        <div style="background:var(--card);border:1px solid var(--border);border-radius:20px;overflow:hidden;">
+          <div style="padding:20px 24px;border-bottom:1px solid var(--border);display:flex;align-items:center;justify-content:space-between;">
+            <h3 style="font-size:1.05rem;font-weight:700;">Cart Items (<span id="cart-item-count">0</span>)</h3>
+            <button class="btn btn-ghost btn-sm" id="clear-cart-btn"><i class="fas fa-trash"></i> Clear Cart</button>
+          </div>
+          <div id="cart-items-container">
+            <!-- Items rendered by JS -->
+          </div>
+        </div>
+
+        <!-- Recommended -->
+        <div style="margin-top:40px;">
+          <div class="section-heading animate-up" style="margin-bottom:24px;">
+            <span class="section-label">Add More</span>
+            <h2 class="section-title" style="font-size:1.5rem;">You Might Also Like <span class="underline-draw"></span></h2>
+          </div>
+          <div class="product-grid product-grid-3 stagger-grid" data-products="all" data-limit="3"></div>
+        </div>
+      </div>
+
+      <!-- ORDER SUMMARY -->
+      <div>
+        <div class="order-summary-card">
+          <h3 class="summary-title">Order Summary</h3>
+
+          <div class="summary-row">
+            <span>Subtotal</span>
+            <span id="summary-subtotal">Rs. 0</span>
+          </div>
+          <div class="summary-row" id="shipping-row">
+            <span>Shipping</span>
+            <span id="summary-shipping" style="color:#38EF7D;">FREE</span>
+          </div>
+          <div class="summary-row">
+            <span style="color:var(--text-muted);font-size:.82rem;">Estimated delivery</span>
+            <span style="font-size:.82rem;">3–5 business days</span>
+          </div>
+
+          <!-- Promo code -->
+          <div class="promo-row">
+            <input type="text" class="promo-input" id="promo-input" placeholder="Promo code (try ROYX10)" />
+            <button class="btn btn-outline btn-sm" id="apply-promo">Apply</button>
+          </div>
+          <div id="promo-msg" style="font-size:.8rem;margin-bottom:12px;display:none;"></div>
+
+          <div class="summary-row total" style="margin-top:8px;">
+            <span>Total</span>
+            <span class="val" id="summary-total">Rs. 0</span>
+          </div>
+
+          <div style="margin-top:8px;padding:12px;background:rgba(56,239,125,.06);border:1px solid rgba(56,239,125,.2);border-radius:10px;font-size:.82rem;color:#38EF7D;display:flex;align-items:center;gap:8px;">
+            <i class="fas fa-shipping-fast"></i>
+            <span id="free-shipping-msg">Add Rs. <span id="remaining-for-free">10,000</span> more for FREE shipping!</span>
+          </div>
+
+          <a href="checkout.html" class="btn btn-neon btn-full btn-lg" style="margin-top:20px;" id="checkout-btn">
+            <i class="fas fa-lock"></i> Proceed to Checkout
+          </a>
+
+          <div style="text-align:center;margin-top:16px;">
+            <div style="display:flex;align-items:center;justify-content:center;gap:6px;color:var(--text-muted);font-size:.8rem;margin-bottom:12px;"><i class="fas fa-lock"></i> Secure 256-bit SSL checkout</div>
+            <div style="display:flex;gap:6px;justify-content:center;flex-wrap:wrap;">
+              <span class="payment-icon">Visa</span>
+              <span class="payment-icon">MC</span>
+              <span class="payment-icon">EasyPaisa</span>
+              <span class="payment-icon">JazzCash</span>
+              <span class="payment-icon">COD</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- WhatsApp order -->
+        <div style="margin-top:16px;background:rgba(37,211,102,.06);border:1px solid rgba(37,211,102,.2);border-radius:16px;padding:20px;text-align:center;">
+          <i class="fab fa-whatsapp" style="font-size:2rem;color:#25D366;display:block;margin-bottom:8px;"></i>
+          <div style="font-weight:600;margin-bottom:4px;font-size:.92rem;">Order via WhatsApp</div>
+          <div style="color:var(--text-muted);font-size:.82rem;margin-bottom:12px;">Prefer to order directly? Chat with us!</div>
+          <a href="https://wa.me/923000000000" class="btn btn-sm btn-full" style="background:#25D366;color:white;border:none;justify-content:center;">
+            <i class="fab fa-whatsapp"></i> Chat to Order
+          </a>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- FOOTER -->
+<footer id="footer">
+  <div class="container">
+    <div class="footer-grid">
+      <div><span class="footer-logo">RoyX</span><p class="footer-tagline">Crafting premium fashion that tells your story.</p><div class="footer-socials"><a href="#" class="social-btn"><i class="fab fa-instagram"></i></a><a href="#" class="social-btn"><i class="fab fa-facebook-f"></i></a><a href="#" class="social-btn"><i class="fab fa-whatsapp"></i></a></div></div>
+      <div><div class="footer-col-title">Shop</div><ul class="footer-links"><li><a href="shop.html?cat=premium">Premium</a></li><li><a href="shop.html?cat=classic">Classic</a></li><li><a href="shop.html?cat=limited">Limited</a></li></ul></div>
+      <div><div class="footer-col-title">Help</div><ul class="footer-links"><li><a href="#">Returns</a></li><li><a href="contact.html">Contact</a></li><li><a href="#">FAQ</a></li></ul></div>
+      <div><div class="footer-col-title">Contact</div><ul class="footer-links" style="gap:10px;"><li style="color:var(--text-muted);font-size:.9rem;">hello@royx.pk</li><li style="color:var(--text-muted);font-size:.9rem;">+92 300 000 0000</li></ul></div>
+    </div>
+    <div class="footer-bottom"><div class="footer-copy">© 2026 <span>RoyX</span>. All rights reserved.</div></div>
+  </div>
+</footer>
+
+<a href="https://wa.me/923000000000" class="wa-float"><i class="fab fa-whatsapp"></i></a>
+
+<script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js"></script>
+<script src="assets/js/cart.js"></script>
+<script src="assets/js/floating.js"></script>
+<script src="assets/js/animations.js"></script>
+<script src="assets/js/main.js"></script>
+
+<script>
+let promoDiscount = 0;
+
+function renderCartItems() {
+  const items = RoyXCart.getItems();
+  const container = document.getElementById('cart-items-container');
+  const emptyEl   = document.getElementById('cart-empty');
+  const cartContent = document.getElementById('cart-content');
+  const countEl   = document.getElementById('cart-item-count');
+
+  if (!items.length) {
+    emptyEl.style.display   = 'block';
+    cartContent.style.display = 'none';
+    return;
+  }
+
+  emptyEl.style.display   = 'none';
+  cartContent.style.display = 'grid';
+  countEl.textContent = items.length;
+
+  container.innerHTML = items.map(item => `
+    <div class="cart-item-row" data-key="${item._key}" style="display:grid;grid-template-columns:1fr auto;gap:16px;padding:20px 24px;border-bottom:1px solid var(--border);align-items:center;">
+      <div class="cart-product">
+        <div class="cart-thumb">
+          <img src="https://picsum.photos/seed/rx${item.id}/80/100" alt="${item.name}" loading="lazy" />
+        </div>
+        <div>
+          <div class="cart-product-name">${item.name}</div>
+          <div class="cart-product-variant">Size: ${item.size || 'M'} · ${item.color || 'Default'}</div>
+          <div style="color:var(--neon);font-weight:700;font-size:.95rem;margin-top:6px;">Rs. ${item.price.toLocaleString()}</div>
+        </div>
+      </div>
+      <div style="display:flex;align-items:center;gap:16px;flex-shrink:0;">
+        <div class="qty-selector" style="transform:scale(.9);">
+          <button class="qty-btn" onclick="changeQty('${item._key}', ${item.qty - 1})">−</button>
+          <div class="qty-val">${item.qty}</div>
+          <button class="qty-btn" onclick="changeQty('${item._key}', ${item.qty + 1})">+</button>
+        </div>
+        <div style="min-width:80px;text-align:right;font-weight:700;">Rs. ${(item.price * item.qty).toLocaleString()}</div>
+        <button class="cart-remove" onclick="removeItem('${item._key}')" aria-label="Remove">
+          <i class="fas fa-trash-alt"></i>
+        </button>
+      </div>
+    </div>
+  `).join('');
+
+  updateSummary();
+}
+
+function updateSummary() {
+  const sub   = RoyXCart.subtotal();
+  const ship  = RoyXCart.shipping();
+  const disc  = Math.round(sub * promoDiscount);
+  const total = sub + ship - disc;
+  const remaining = Math.max(0, 10000 - sub);
+
+  document.getElementById('summary-subtotal').textContent = `Rs. ${sub.toLocaleString()}`;
+  document.getElementById('summary-shipping').textContent  = ship === 0 ? 'FREE' : `Rs. ${ship.toLocaleString()}`;
+  document.getElementById('summary-shipping').style.color  = ship === 0 ? '#38EF7D' : 'var(--text-muted)';
+  document.getElementById('summary-total').textContent     = `Rs. ${total.toLocaleString()}`;
+  document.getElementById('remaining-for-free').textContent = remaining.toLocaleString();
+
+  const msg = document.getElementById('free-shipping-msg');
+  if (remaining === 0) {
+    msg.innerHTML = `<i class="fas fa-check-circle"></i> You've unlocked FREE shipping! 🎉`;
+    msg.closest('div').style.background = 'rgba(56,239,125,.08)';
+  } else {
+    msg.innerHTML = `Add Rs. <span id="remaining-for-free">${remaining.toLocaleString()}</span> more for FREE shipping!`;
+  }
+
+  if (typeof gsap !== 'undefined') {
+    gsap.fromTo('#summary-total', { scale: 1.1 }, { scale: 1, duration: .3, ease: 'back.out(2)' });
+  }
+}
+
+function changeQty(key, qty) {
+  RoyXCart.updateQty(key, qty);
+  renderCartItems();
+}
+
+function removeItem(key) {
+  const row = document.querySelector(`[data-key="${key}"]`);
+  if (row && typeof gsap !== 'undefined') {
+    gsap.to(row, { x: 60, opacity: 0, height: 0, padding: 0, duration: .4, ease: 'power2.in', onComplete() {
+      RoyXCart.remove(key);
+      renderCartItems();
+    }});
+  } else {
+    RoyXCart.remove(key);
+    renderCartItems();
+  }
+}
+
+document.getElementById('clear-cart-btn')?.addEventListener('click', () => {
+  if (confirm('Clear all items from cart?')) {
+    RoyXCart.clear();
+    renderCartItems();
+  }
+});
+
+document.getElementById('apply-promo')?.addEventListener('click', () => {
+  const code = document.getElementById('promo-input')?.value;
+  const discount = RoyXCart.applyPromo(code);
+  const msgEl = document.getElementById('promo-msg');
+  if (discount !== null) {
+    promoDiscount = discount;
+    msgEl.style.display = 'block';
+    msgEl.style.color = '#38EF7D';
+    msgEl.textContent = `✓ Promo applied: ${discount * 100}% off`;
+    updateSummary();
+  } else {
+    msgEl.style.display = 'block';
+    msgEl.style.color = '#FF416C';
+    msgEl.textContent = '✗ Invalid promo code';
+  }
+});
+
+// Initial render
+renderCartItems();
+</script>
+</body>
+</html>

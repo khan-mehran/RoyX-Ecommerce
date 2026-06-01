@@ -1,0 +1,401 @@
+<!DOCTYPE html>
+<html lang="en" class="">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="RoyX — Premium fashion brand. Shop our exclusive collections with fast delivery across Pakistan." />
+  <meta property="og:title" content="RoyX — Elevate Your Style" />
+  <title>RoyX — Elevate Your Style</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Raleway:wght@300;400;500;600;700;800;900&family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" />
+  <link rel="stylesheet" href="assets/css/main.css" />
+  <link rel="stylesheet" href="assets/css/animations.css" />
+  <script>if(localStorage.getItem('royx-theme')==='light')document.documentElement.classList.add('light-mode');</script>
+</head>
+<body>
+
+<div id="scroll-progress"></div>
+
+<!-- ANNOUNCEMENT BAR -->
+<div class="announcement-bar">
+  <div class="announcement-track">
+    <div class="announcement-inner">
+      <span class="announcement-item">✨ FREE DELIVERY on orders above Rs. 10,000 <span class="sep">|</span> WhatsApp: +92 300 000 0000 ✨</span>
+      <span class="announcement-item">🔥 USE CODE <strong>ROYX20</strong> FOR 20% OFF <span class="sep">|</span> Limited Time Only</span>
+      <span class="announcement-item">🚚 Express Delivery Available <span class="sep">|</span> Easy 30-Day Returns</span>
+      <span class="announcement-item">💎 New Arrivals Every Friday <span class="sep">|</span> Sign up for Early Access</span>
+      <span class="announcement-item">✨ FREE DELIVERY on orders above Rs. 10,000 <span class="sep">|</span> WhatsApp: +92 300 000 0000 ✨</span>
+      <span class="announcement-item">🔥 USE CODE <strong>ROYX20</strong> FOR 20% OFF <span class="sep">|</span> Limited Time Only</span>
+      <span class="announcement-item">🚚 Express Delivery Available <span class="sep">|</span> Easy 30-Day Returns</span>
+      <span class="announcement-item">💎 New Arrivals Every Friday <span class="sep">|</span> Sign up for Early Access</span>
+    </div>
+  </div>
+</div>
+
+<!-- NAVBAR -->
+<nav id="navbar">
+  <div class="container nav-inner">
+    <a href="index.html" class="nav-logo">RoyX</a>
+    <ul class="nav-menu">
+      <li class="nav-item"><a href="index.html" class="nav-link active">Home</a></li>
+      <li class="nav-item">
+        <span class="nav-link">New Arrivals <i class="fas fa-chevron-down"></i></span>
+        <div class="mega-menu mega-menu-simple">
+          <a href="shop.html?sort=new" class="mega-link">New This Week</a>
+          <a href="shop.html?cat=limited" class="mega-link">Limited Edition</a>
+          <a href="shop.html?cat=seasonal" class="mega-link">Seasonal Picks</a>
+        </div>
+      </li>
+      <li class="nav-item">
+        <span class="nav-link">Collections <i class="fas fa-chevron-down"></i></span>
+        <div class="mega-menu">
+          <div>
+            <div class="mega-col-title">By Style</div>
+            <a href="shop.html?cat=premium" class="mega-link">Premium Collection</a>
+            <a href="shop.html?cat=classic" class="mega-link">Classic Series</a>
+            <a href="shop.html?cat=limited" class="mega-link">Limited Edition</a>
+          </div>
+          <div>
+            <div class="mega-col-title">By Season</div>
+            <a href="shop.html?cat=seasonal" class="mega-link">Seasonal Picks</a>
+            <a href="shop.html?cat=winter" class="mega-link">Winter Collection</a>
+          </div>
+          <div>
+            <div class="mega-col-title">Sets & More</div>
+            <a href="shop.html?cat=combo" class="mega-link">Combo Sets</a>
+            <a href="shop.html?cat=accessories" class="mega-link">Accessories</a>
+          </div>
+        </div>
+      </li>
+      <li class="nav-item"><a href="shop.html" class="nav-link">Shop All</a></li>
+      <li class="nav-item"><a href="shop.html?sort=sale" class="nav-link" style="color:#FF416C;">Sale <span style="font-size:.65rem;background:#FF416C;color:#fff;padding:2px 6px;border-radius:4px;margin-left:4px;">HOT</span></a></li>
+      <li class="nav-item"><a href="about.html" class="nav-link">About</a></li>
+    </ul>
+    <div class="nav-actions">
+      <button class="nav-icon-btn search-open-btn" aria-label="Search"><i class="fas fa-search"></i></button>
+      <button class="nav-icon-btn" aria-label="Wishlist"><i class="fas fa-heart"></i></button>
+      <button class="nav-icon-btn" id="theme-toggle" aria-label="Toggle theme">
+        <i class="fas fa-sun theme-icon-sun"></i>
+        <i class="fas fa-moon theme-icon-moon" style="display:none;"></i>
+      </button>
+      <a href="cart.html" class="nav-icon-btn" style="position:relative;"><i class="fas fa-shopping-bag"></i><span class="cart-badge">0</span></a>
+      <a href="shop.html" class="btn btn-neon btn-sm" style="margin-left:8px;">Shop Now</a>
+      <button class="hamburger" aria-label="Menu"><span></span><span></span><span></span></button>
+    </div>
+  </div>
+</nav>
+
+<!-- Mobile Nav -->
+<div class="mobile-nav-overlay">
+  <a href="index.html" class="mobile-nav-link">Home</a>
+  <a href="shop.html?sort=new" class="mobile-nav-link">New Arrivals</a>
+  <a href="shop.html" class="mobile-nav-link">Collections</a>
+  <a href="shop.html" class="mobile-nav-link">Shop All</a>
+  <a href="shop.html?sort=sale" class="mobile-nav-link" style="color:#FF416C;">Sale 🔥</a>
+  <a href="about.html" class="mobile-nav-link">About</a>
+  <a href="contact.html" class="mobile-nav-link">Contact</a>
+  <a href="cart.html" class="mobile-nav-link">Cart 🛒</a>
+</div>
+
+<!-- Search Overlay -->
+<div class="search-overlay" id="search-overlay">
+  <div class="search-box">
+    <p style="text-align:center;color:var(--text-muted);font-size:.85rem;letter-spacing:2px;text-transform:uppercase;margin-bottom:20px;">Search RoyX</p>
+    <div class="search-input-wrap">
+      <input type="text" class="search-input" id="search-input" placeholder="Search products, collections..." autocomplete="off" />
+      <i class="fas fa-times search-close"></i>
+    </div>
+    <p style="text-align:center;color:var(--text-muted);font-size:.8rem;margin-top:16px;">Try: "Premium", "Combo Set", "Limited Edition"</p>
+  </div>
+</div>
+
+<!-- HERO SLIDER -->
+<section class="hero-slider" style="position:relative;">
+  <canvas id="hero-canvas" style="position:absolute;inset:0;width:100%;height:100%;pointer-events:none;z-index:1;"></canvas>
+
+  <!-- Slide 1 -->
+  <div class="hero-slide" style="background-image:url('https://images.unsplash.com/photo-1558769132-cb1aea458c5e?w=1920&h=1080&fit=crop&q=80');background-size:cover;background-position:center top;">
+    <div class="hero-slide-overlay"></div>
+    <div class="hero-content" style="z-index:3;">
+      <div class="hero-tag">✨ New Collection 2026</div>
+      <h1 class="hero-title">
+        <div class="word"><span>ELEVATE</span></div>&nbsp;
+        <div class="word"><span>YOUR</span></div>&nbsp;
+        <div class="word"><span style="background:linear-gradient(135deg,#00D4FF,#BF5AF2);-webkit-background-clip:text;-webkit-text-fill-color:transparent;background-clip:text;">STYLE</span></div>
+      </h1>
+      <p class="hero-subtitle">Discover the RoyX Signature Collection — where craftsmanship meets contemporary design.</p>
+      <div class="hero-cta">
+        <a href="shop.html" class="btn btn-neon btn-lg">Shop Now <i class="fas fa-arrow-right"></i></a>
+        <a href="shop.html?cat=limited" class="btn btn-outline btn-lg">Limited Edition</a>
+      </div>
+    </div>
+  </div>
+
+  <!-- Slide 2 -->
+  <div class="hero-slide" style="background-image:url('https://images.unsplash.com/photo-1490481651871-ab68de25d43d?w=1920&h=1080&fit=crop&q=80');background-size:cover;background-position:center;">
+    <div class="hero-slide-overlay"></div>
+    <div class="hero-content" style="z-index:3;">
+      <div class="hero-tag">🔥 Best Sellers</div>
+      <h1 class="hero-title">
+        <div class="word"><span>CRAFTED</span></div>&nbsp;
+        <div class="word"><span>FOR</span></div>&nbsp;
+        <div class="word"><span style="background:linear-gradient(135deg,#BF5AF2,#FF416C);-webkit-background-clip:text;-webkit-text-fill-color:transparent;background-clip:text;">LEGENDS</span></div>
+      </h1>
+      <p class="hero-subtitle">Our premium range combines the finest materials with timeless design sensibility.</p>
+      <div class="hero-cta">
+        <a href="shop.html?cat=premium" class="btn btn-neon btn-lg">Explore Premium</a>
+        <a href="about.html" class="btn btn-outline btn-lg">Our Story</a>
+      </div>
+    </div>
+  </div>
+
+  <!-- Slide 3 -->
+  <div class="hero-slide" style="background-image:url('https://images.unsplash.com/photo-1469334031218-e382a71b716b?w=1920&h=1080&fit=crop&q=80');background-size:cover;background-position:center;">
+    <div class="hero-slide-overlay"></div>
+    <div class="hero-content" style="z-index:3;">
+      <div class="hero-tag">💎 Exclusive Drops</div>
+      <h1 class="hero-title">
+        <div class="word"><span>ONLY</span></div>&nbsp;
+        <div class="word"><span>THE</span></div>&nbsp;
+        <div class="word"><span style="background:linear-gradient(135deg,#00D4FF,#38EF7D);-webkit-background-clip:text;-webkit-text-fill-color:transparent;background-clip:text;">FINEST</span></div>
+      </h1>
+      <p class="hero-subtitle">Limited Edition pieces designed for those who dare to stand apart. Once gone, gone forever.</p>
+      <div class="hero-cta">
+        <a href="shop.html?cat=limited" class="btn btn-neon btn-lg">Shop Limited <i class="fas fa-gem"></i></a>
+        <a href="shop.html?sort=sale" class="btn btn-outline btn-lg">View Sale</a>
+      </div>
+    </div>
+  </div>
+
+  <button class="slider-btn slider-prev" aria-label="Previous"><i class="fas fa-chevron-left"></i></button>
+  <button class="slider-btn slider-next" aria-label="Next"><i class="fas fa-chevron-right"></i></button>
+  <div class="slider-dots">
+    <div class="slider-dot"></div>
+    <div class="slider-dot"></div>
+    <div class="slider-dot"></div>
+  </div>
+</section>
+
+<!-- CATEGORY GRID -->
+<section class="section" style="background:var(--surface);">
+  <div class="container">
+    <div class="section-heading animate-up">
+      <span class="section-label">Browse</span>
+      <h2 class="section-title">Shop by Category <span class="underline-draw"></span></h2>
+    </div>
+    <div class="category-grid stagger-grid">
+      <a href="shop.html?cat=premium" class="category-card"><img class="category-img" src="https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?w=400&h=400&fit=crop&q=80" alt="Premium Collection" /><div class="category-overlay"><div class="category-name">Premium Collection</div><div class="category-explore">Explore →</div></div></a>
+      <a href="shop.html?cat=classic" class="category-card"><img class="category-img" src="https://images.unsplash.com/photo-1516257984-b1b4d707412e?w=400&h=400&fit=crop&q=80" alt="Classic Series" /><div class="category-overlay"><div class="category-name">Classic Series</div><div class="category-explore">Explore →</div></div></a>
+      <a href="shop.html?cat=limited" class="category-card"><img class="category-img" src="https://images.unsplash.com/photo-1539109136881-3be0616acf4b?w=400&h=400&fit=crop&q=80" alt="Limited Edition" /><div class="category-overlay"><div class="category-name">Limited Edition</div><div class="category-explore">Explore →</div></div></a>
+      <a href="shop.html?cat=combo" class="category-card"><img class="category-img" src="https://images.unsplash.com/photo-1441984904996-e0b6ba687e04?w=400&h=400&fit=crop&q=80" alt="Combo Sets" /><div class="category-overlay"><div class="category-name">Combo Sets</div><div class="category-explore">Explore →</div></div></a>
+      <a href="shop.html?cat=seasonal" class="category-card"><img class="category-img" src="https://images.unsplash.com/photo-1534126511673-b6899657816a?w=400&h=400&fit=crop&q=80" alt="Seasonal Picks" /><div class="category-overlay"><div class="category-name">Seasonal Picks</div><div class="category-explore">Explore →</div></div></a>
+      <a href="shop.html?cat=accessories" class="category-card"><img class="category-img" src="https://images.unsplash.com/photo-1553062407-98eeb64c6a62?w=400&h=400&fit=crop&q=80" alt="Accessories" /><div class="category-overlay"><div class="category-name">Accessories</div><div class="category-explore">Explore →</div></div></a>
+      <a href="shop.html?sort=sale" class="category-card"><img class="category-img" src="https://images.unsplash.com/photo-1483985988355-763728e1935b?w=400&h=400&fit=crop&q=80" alt="Sale Items" /><div class="category-overlay"><div class="category-name">Sale Items</div><div class="category-explore">Shop Sale →</div></div></a>
+      <a href="shop.html" class="category-card"><img class="category-img" src="https://images.unsplash.com/photo-1558618666-fcd25c85cd64?w=400&h=400&fit=crop&q=80" alt="View All" /><div class="category-overlay"><div class="category-name">View All</div><div class="category-explore">All Products →</div></div></a>
+    </div>
+  </div>
+</section>
+
+<!-- MOST LOVED -->
+<section class="section">
+  <div class="container">
+    <div class="section-heading animate-up" style="display:flex;align-items:flex-end;justify-content:space-between;flex-wrap:wrap;gap:16px;">
+      <div><span class="section-label">Fan Favorites</span><h2 class="section-title">Most Loved <span class="underline-draw"></span></h2></div>
+      <a href="shop.html?sort=popular" class="view-all">View All <i class="fas fa-arrow-right"></i></a>
+    </div>
+    <div class="product-grid stagger-grid" data-products="all" data-limit="8" data-sort="popular"></div>
+  </div>
+</section>
+
+<!-- FEATURED BANNER -->
+<section class="section" style="background:var(--surface);">
+  <div class="container animate-up">
+    <div class="featured-banner" style="position:relative;overflow:hidden;">
+      <span class="banner-sparkle" style="position:absolute;top:15%;right:15%;font-size:2rem;color:rgba(255,215,0,0.7);pointer-events:none;z-index:2;">✦</span>
+      <span class="banner-sparkle" style="position:absolute;top:60%;right:28%;font-size:1.2rem;color:rgba(191,90,242,0.7);pointer-events:none;z-index:2;">✧</span>
+      <span class="banner-sparkle" style="position:absolute;bottom:20%;right:8%;font-size:1.6rem;color:rgba(0,212,255,0.6);pointer-events:none;z-index:2;">★</span>
+      <div class="featured-banner-content">
+        <span class="section-label" style="color:rgba(255,255,255,0.8);">Featured</span>
+        <h2 class="featured-banner-title">The RoyX Gold Edition</h2>
+        <p class="featured-banner-sub">Our most exclusive release yet. Handcrafted with precision. Only 50 pieces available worldwide.</p>
+        <div style="display:flex;gap:12px;flex-wrap:wrap;">
+          <a href="shop.html?cat=limited" class="btn btn-lg" style="background:linear-gradient(135deg,#B8860B,#FFD700,#B8860B);color:#000;font-weight:800;"><i class="fas fa-crown"></i> Shop Gold Edition</a>
+          <a href="product.html?id=9" class="btn btn-outline btn-lg" style="border-color:rgba(255,255,255,0.5);color:white;">View Details</a>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- NEW ARRIVALS -->
+<section class="section">
+  <div class="container">
+    <div class="section-heading animate-up" style="display:flex;align-items:flex-end;justify-content:space-between;flex-wrap:wrap;gap:16px;">
+      <div><span class="section-label">Fresh In</span><h2 class="section-title">New Arrivals <span class="underline-draw"></span></h2></div>
+      <a href="shop.html?sort=new" class="view-all">View All <i class="fas fa-arrow-right"></i></a>
+    </div>
+    <div class="product-grid stagger-grid" data-products="all" data-limit="4" data-sort="new"></div>
+  </div>
+</section>
+
+<!-- BEST SELLERS -->
+<section class="section" style="background:var(--surface);">
+  <div class="container">
+    <div class="section-heading animate-up" style="display:flex;align-items:flex-end;justify-content:space-between;flex-wrap:wrap;gap:16px;">
+      <div><span class="section-label">Customer Picks</span><h2 class="section-title">Best Sellers <span class="underline-draw"></span></h2></div>
+      <a href="shop.html?sort=top" class="view-all">View All <i class="fas fa-arrow-right"></i></a>
+    </div>
+    <div class="product-grid stagger-grid" data-products="all" data-limit="4" data-sort="top"></div>
+  </div>
+</section>
+
+<!-- COMBO SETS -->
+<section class="section">
+  <div class="container">
+    <div class="section-heading animate-up" style="display:flex;align-items:flex-end;justify-content:space-between;flex-wrap:wrap;gap:16px;">
+      <div><span class="section-label">Better Together</span><h2 class="section-title">Combo Sets <span class="underline-draw"></span></h2></div>
+      <a href="shop.html?cat=combo" class="view-all">View All <i class="fas fa-arrow-right"></i></a>
+    </div>
+    <div class="product-grid stagger-grid" data-products="combo" data-limit="4"></div>
+  </div>
+</section>
+
+<!-- WHY ROYX -->
+<section class="section" style="background:var(--surface);">
+  <div class="container">
+    <div class="section-heading center animate-up">
+      <span class="section-label">Why RoyX</span>
+      <h2 class="section-title">The RoyX Promise <span class="underline-draw"></span></h2>
+      <p class="section-sub">Everything we do is built around making your experience exceptional — from first click to final delivery.</p>
+    </div>
+    <div class="value-grid stagger-grid">
+      <div class="value-card"><div class="value-icon">🚚</div><div class="value-title">Free Delivery</div><div class="value-desc">Complimentary shipping on all orders above Rs. 10,000. Express options available nationwide.</div></div>
+      <div class="value-card"><div class="value-icon">💎</div><div class="value-title">Premium Quality</div><div class="value-desc">Each piece is handcrafted with premium materials, passing rigorous quality checks before reaching you.</div></div>
+      <div class="value-card"><div class="value-icon">🔄</div><div class="value-title">Easy Returns</div><div class="value-desc">30-day hassle-free return policy. Not satisfied? We'll make it right, no questions asked.</div></div>
+      <div class="value-card"><div class="value-icon">🔒</div><div class="value-title">Secure Payment</div><div class="value-desc">Bank-level encryption on all transactions. Shop with complete confidence and peace of mind.</div></div>
+    </div>
+  </div>
+</section>
+
+<!-- REVIEWS MARQUEE -->
+<section class="section" style="overflow:hidden;padding-bottom:40px;">
+  <div class="container"><div class="section-heading center animate-up"><span class="section-label">Social Proof</span><h2 class="section-title">What Our Customers Say <span class="underline-draw"></span></h2></div></div>
+  <div class="reviews-track-wrap">
+    <div class="reviews-track">
+      <div class="review-card"><div class="review-stars">★★★★★</div><p class="review-text">"Absolutely love my RoyX purchase! The quality is unmatched and it arrived faster than expected."</p><div class="review-author"><div class="review-avatar">AK</div><div><div class="review-name">Ahmed Khan</div><div class="review-product">RoyX Signature Classic</div></div></div></div>
+      <div class="review-card"><div class="review-stars">★★★★★</div><p class="review-text">"I've ordered 3 times now and each time the product exceeds my expectations. RoyX is simply the best."</p><div class="review-author"><div class="review-avatar" style="background:var(--gradient-2);">SR</div><div><div class="review-name">Sara Raza</div><div class="review-product">Premium Collection</div></div></div></div>
+      <div class="review-card"><div class="review-stars">★★★★★</div><p class="review-text">"The Limited Edition piece I got is a real showstopper. Worth every rupee and so much more!"</p><div class="review-author"><div class="review-avatar" style="background:linear-gradient(135deg,#11998E,#38EF7D);">MH</div><div><div class="review-name">M. Hassan</div><div class="review-product">Limited Edition Black</div></div></div></div>
+      <div class="review-card"><div class="review-stars">★★★★★</div><p class="review-text">"Gifted the combo set to my husband and he was absolutely thrilled. Beautiful packaging too!"</p><div class="review-author"><div class="review-avatar" style="background:linear-gradient(135deg,#F7971E,#FFD200);">FA</div><div><div class="review-name">Fatima Ali</div><div class="review-product">Combo Set Premium</div></div></div></div>
+      <div class="review-card"><div class="review-stars">★★★★★</div><p class="review-text">"Customer service is incredible. Had a minor issue and they resolved it within hours. 10/10 brand."</p><div class="review-author"><div class="review-avatar" style="background:linear-gradient(135deg,#FF416C,#FF4B2B);">UQ</div><div><div class="review-name">Usman Q.</div><div class="review-product">Heritage Collection</div></div></div></div>
+      <div class="review-card"><div class="review-stars">★★★★★</div><p class="review-text">"Fast delivery, premium product, excellent packaging. This is what every brand should aspire to."</p><div class="review-author"><div class="review-avatar" style="background:linear-gradient(135deg,#03045A,#BF5AF2);">ZN</div><div><div class="review-name">Zara Noor</div><div class="review-product">Gold Edition</div></div></div></div>
+      <!-- Duplicate for seamless loop -->
+      <div class="review-card"><div class="review-stars">★★★★★</div><p class="review-text">"Absolutely love my RoyX purchase! The quality is unmatched and it arrived faster than expected."</p><div class="review-author"><div class="review-avatar">AK</div><div><div class="review-name">Ahmed Khan</div><div class="review-product">RoyX Signature Classic</div></div></div></div>
+      <div class="review-card"><div class="review-stars">★★★★★</div><p class="review-text">"I've ordered 3 times now and each time the product exceeds my expectations. RoyX is simply the best."</p><div class="review-author"><div class="review-avatar" style="background:var(--gradient-2);">SR</div><div><div class="review-name">Sara Raza</div><div class="review-product">Premium Collection</div></div></div></div>
+      <div class="review-card"><div class="review-stars">★★★★★</div><p class="review-text">"The Limited Edition piece I got is a real showstopper. Worth every rupee and so much more!"</p><div class="review-author"><div class="review-avatar" style="background:linear-gradient(135deg,#11998E,#38EF7D);">MH</div><div><div class="review-name">M. Hassan</div><div class="review-product">Limited Edition Black</div></div></div></div>
+      <div class="review-card"><div class="review-stars">★★★★★</div><p class="review-text">"Gifted the combo set to my husband and he was absolutely thrilled. Beautiful packaging too!"</p><div class="review-author"><div class="review-avatar" style="background:linear-gradient(135deg,#F7971E,#FFD200);">FA</div><div><div class="review-name">Fatima Ali</div><div class="review-product">Combo Set Premium</div></div></div></div>
+      <div class="review-card"><div class="review-stars">★★★★★</div><p class="review-text">"Customer service is incredible. Had a minor issue and they resolved it within hours. 10/10 brand."</p><div class="review-author"><div class="review-avatar" style="background:linear-gradient(135deg,#FF416C,#FF4B2B);">UQ</div><div><div class="review-name">Usman Q.</div><div class="review-product">Heritage Collection</div></div></div></div>
+      <div class="review-card"><div class="review-stars">★★★★★</div><p class="review-text">"Fast delivery, premium product, excellent packaging. This is what every brand should aspire to."</p><div class="review-author"><div class="review-avatar" style="background:linear-gradient(135deg,#03045A,#BF5AF2);">ZN</div><div><div class="review-name">Zara Noor</div><div class="review-product">Gold Edition</div></div></div></div>
+    </div>
+  </div>
+</section>
+
+<!-- NEWSLETTER -->
+<section class="newsletter-section" style="position:relative;overflow:hidden;">
+  <div class="container" style="text-align:center;position:relative;z-index:1;">
+    <span style="font-size:.75rem;font-weight:700;letter-spacing:2.5px;text-transform:uppercase;color:rgba(255,255,255,.7);display:block;margin-bottom:12px;">Stay Updated</span>
+    <h2 style="font-family:'Playfair Display',serif;font-size:clamp(1.8rem,4vw,2.8rem);font-weight:900;color:#fff;margin-bottom:12px;">Get Exclusive Access</h2>
+    <p style="color:rgba(255,255,255,.8);font-size:1rem;">Subscribe for early access to new drops, exclusive deals, and style tips.</p>
+    <form class="newsletter-form" onsubmit="event.preventDefault();this.innerHTML='<p style=color:white;font-weight:600;padding:16px 0;>✓ You\'re subscribed! Watch for exclusive deals.</p>';">
+      <input type="email" class="newsletter-input" placeholder="Your email address" required />
+      <button type="submit" class="newsletter-btn">Subscribe →</button>
+    </form>
+  </div>
+</section>
+
+<!-- FOOTER -->
+<footer id="footer">
+  <div class="container">
+    <div class="footer-grid">
+      <div>
+        <span class="footer-logo">RoyX</span>
+        <p class="footer-tagline">Crafting premium fashion that tells your story. Elevate your everyday with RoyX.</p>
+        <div class="footer-socials">
+          <a href="#" class="social-btn" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+          <a href="#" class="social-btn" aria-label="Facebook"><i class="fab fa-facebook-f"></i></a>
+          <a href="#" class="social-btn" aria-label="WhatsApp"><i class="fab fa-whatsapp"></i></a>
+          <a href="#" class="social-btn" aria-label="TikTok"><i class="fab fa-tiktok"></i></a>
+          <a href="#" class="social-btn" aria-label="YouTube"><i class="fab fa-youtube"></i></a>
+        </div>
+      </div>
+      <div>
+        <div class="footer-col-title">Quick Links</div>
+        <ul class="footer-links">
+          <li><a href="index.html">Home</a></li>
+          <li><a href="about.html">About RoyX</a></li>
+          <li><a href="shop.html">Shop All</a></li>
+          <li><a href="contact.html">Contact</a></li>
+          <li><a href="#">Size Guide</a></li>
+          <li><a href="#">FAQ</a></li>
+        </ul>
+      </div>
+      <div>
+        <div class="footer-col-title">Collections</div>
+        <ul class="footer-links">
+          <li><a href="shop.html?cat=premium">Premium Collection</a></li>
+          <li><a href="shop.html?cat=classic">Classic Series</a></li>
+          <li><a href="shop.html?cat=limited">Limited Edition</a></li>
+          <li><a href="shop.html?cat=seasonal">Seasonal Picks</a></li>
+          <li><a href="shop.html?cat=combo">Combo Sets</a></li>
+          <li><a href="shop.html?sort=sale" style="color:#FF416C;">Sale Items 🔥</a></li>
+        </ul>
+      </div>
+      <div>
+        <div class="footer-col-title">Get In Touch</div>
+        <ul class="footer-links" style="gap:14px;">
+          <li style="display:flex;gap:10px;color:var(--text-muted);font-size:.9rem;align-items:flex-start;"><i class="fab fa-whatsapp" style="color:#25D366;margin-top:3px;flex-shrink:0;font-size:1rem;"></i><span>+92 300 000 0000</span></li>
+          <li style="display:flex;gap:10px;color:var(--text-muted);font-size:.9rem;align-items:flex-start;"><i class="fas fa-envelope" style="color:var(--neon);margin-top:3px;flex-shrink:0;"></i><span>hello@royx.pk</span></li>
+          <li style="display:flex;gap:10px;color:var(--text-muted);font-size:.9rem;align-items:flex-start;"><i class="fas fa-map-marker-alt" style="color:var(--neon-purple);margin-top:3px;flex-shrink:0;"></i><span>Karachi, Pakistan</span></li>
+          <li style="margin-top:8px;"><a href="https://wa.me/923000000000" class="btn btn-neon btn-sm" style="background:#25D366;box-shadow:0 4px 20px rgba(37,211,102,.4);"><i class="fab fa-whatsapp"></i> Chat on WhatsApp</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <div class="footer-copy">© 2026 <span>RoyX</span>. All rights reserved. Made with ❤️ in Pakistan</div>
+      <div class="payment-icons">
+        <span class="payment-icon">Visa</span>
+        <span class="payment-icon">MC</span>
+        <span class="payment-icon">EasyPaisa</span>
+        <span class="payment-icon">JazzCash</span>
+        <span class="payment-icon">COD</span>
+      </div>
+    </div>
+  </div>
+</footer>
+
+<!-- WhatsApp Float -->
+<a href="https://wa.me/923000000000" class="wa-float" aria-label="WhatsApp"><i class="fab fa-whatsapp"></i></a>
+
+<!-- Back to Top -->
+<button id="back-to-top" aria-label="Back to top" style="position:fixed;bottom:90px;right:28px;z-index:800;opacity:0;transform:translateY(20px);transition:all .3s ease;width:44px;height:44px;border-radius:12px;background:var(--gradient);border:none;color:white;cursor:pointer;font-size:1rem;display:flex;align-items:center;justify-content:center;">
+  <i class="fas fa-arrow-up"></i>
+</button>
+
+<script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js"></script>
+<script src="assets/js/cart.js"></script>
+<script src="assets/js/floating.js"></script>
+<script src="assets/js/animations.js"></script>
+<script src="assets/js/main.js"></script>
+<script>
+document.getElementById('back-to-top').addEventListener('click',()=>window.scrollTo({top:0,behavior:'smooth'}));
+window.addEventListener('scroll',()=>{
+  const btn=document.getElementById('back-to-top');
+  if(window.scrollY>400){btn.style.opacity='1';btn.style.transform='translateY(0)';}
+  else{btn.style.opacity='0';btn.style.transform='translateY(20px)';}
+},{passive:true});
+</script>
+</body>
+</html>

@@ -1,0 +1,331 @@
+<!DOCTYPE html>
+<html lang="en" class="">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Shop all RoyX collections — Premium, Classic, Limited Edition, Combo Sets and more." />
+  <title>Shop All — RoyX</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Raleway:wght@300;400;500;600;700;800;900&family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" />
+  <link rel="stylesheet" href="assets/css/main.css" />
+  <link rel="stylesheet" href="assets/css/animations.css" />
+  <script>if(localStorage.getItem('royx-theme')==='light')document.documentElement.classList.add('light-mode');</script>
+</head>
+<body>
+
+<!-- ANNOUNCEMENT BAR -->
+<div class="announcement-bar">
+  <div class="announcement-track">
+    <div class="announcement-inner">
+      <span class="announcement-item">✨ FREE DELIVERY on orders above Rs. 10,000 <span class="sep">|</span> WhatsApp: +92 300 000 0000 ✨</span>
+      <span class="announcement-item">🔥 USE CODE <strong>ROYX20</strong> FOR 20% OFF <span class="sep">|</span> Limited Time Only</span>
+      <span class="announcement-item">✨ FREE DELIVERY on orders above Rs. 10,000 <span class="sep">|</span> WhatsApp: +92 300 000 0000 ✨</span>
+      <span class="announcement-item">🔥 USE CODE <strong>ROYX20</strong> FOR 20% OFF <span class="sep">|</span> Limited Time Only</span>
+    </div>
+  </div>
+</div>
+
+<!-- NAVBAR -->
+<nav id="navbar">
+  <div class="container nav-inner">
+    <a href="index.html" class="nav-logo">RoyX</a>
+    <ul class="nav-menu">
+      <li class="nav-item"><a href="index.html" class="nav-link">Home</a></li>
+      <li class="nav-item"><a href="shop.html?sort=new" class="nav-link">New Arrivals</a></li>
+      <li class="nav-item"><a href="shop.html" class="nav-link active">Shop All</a></li>
+      <li class="nav-item"><a href="shop.html?sort=sale" class="nav-link" style="color:#FF416C;">Sale 🔥</a></li>
+      <li class="nav-item"><a href="about.html" class="nav-link">About</a></li>
+    </ul>
+    <div class="nav-actions">
+      <button class="nav-icon-btn search-open-btn" aria-label="Search"><i class="fas fa-search"></i></button>
+      <button class="nav-icon-btn" id="theme-toggle" aria-label="Toggle theme">
+        <i class="fas fa-sun theme-icon-sun"></i>
+        <i class="fas fa-moon theme-icon-moon" style="display:none;"></i>
+      </button>
+      <a href="cart.html" class="nav-icon-btn" style="position:relative;"><i class="fas fa-shopping-bag"></i><span class="cart-badge">0</span></a>
+      <button class="hamburger" aria-label="Menu"><span></span><span></span><span></span></button>
+    </div>
+  </div>
+</nav>
+
+<div class="mobile-nav-overlay">
+  <a href="index.html" class="mobile-nav-link">Home</a>
+  <a href="shop.html" class="mobile-nav-link">Shop All</a>
+  <a href="about.html" class="mobile-nav-link">About</a>
+  <a href="contact.html" class="mobile-nav-link">Contact</a>
+  <a href="cart.html" class="mobile-nav-link">Cart 🛒</a>
+</div>
+
+<div class="search-overlay" id="search-overlay">
+  <div class="search-box">
+    <p style="text-align:center;color:var(--text-muted);font-size:.85rem;letter-spacing:2px;text-transform:uppercase;margin-bottom:20px;">Search RoyX</p>
+    <div class="search-input-wrap">
+      <input type="text" class="search-input" id="search-input" placeholder="Search products..." autocomplete="off" />
+      <i class="fas fa-times search-close"></i>
+    </div>
+  </div>
+</div>
+
+<!-- PAGE HERO -->
+<div style="background:var(--gradient);padding:60px 0;text-align:center;position:relative;overflow:hidden;">
+  <div style="position:absolute;inset:0;background:radial-gradient(ellipse at center,rgba(0,212,255,.08) 0%,transparent 70%);pointer-events:none;"></div>
+  <div class="container" style="position:relative;z-index:1;">
+    <div style="font-size:.75rem;font-weight:700;letter-spacing:2px;text-transform:uppercase;color:rgba(255,255,255,.7);margin-bottom:10px;">Browse</div>
+    <h1 style="font-family:'Playfair Display',serif;font-size:clamp(2rem,5vw,3.5rem);font-weight:900;color:white;margin-bottom:10px;">All Collections</h1>
+    <p style="color:rgba(255,255,255,.8);font-size:1rem;">Discover every RoyX piece, from signature classics to exclusive limited editions.</p>
+    <div style="display:flex;align-items:center;justify-content:center;gap:8px;margin-top:16px;font-size:.85rem;color:rgba(255,255,255,.6);">
+      <a href="index.html" style="color:rgba(255,255,255,.6);transition:color .2s;">Home</a>
+      <span>/</span>
+      <span style="color:white;font-weight:600;">Shop All</span>
+    </div>
+  </div>
+</div>
+
+<!-- MAIN SHOP -->
+<section class="section">
+  <div class="container">
+
+    <!-- Mobile filter toggle -->
+    <button class="filter-toggle-btn btn btn-ghost btn-sm" style="display:none;margin-bottom:16px;" id="filter-toggle-btn">
+      <i class="fas fa-sliders-h"></i> Filters
+    </button>
+
+    <div class="shop-layout" id="shop-layout">
+
+      <!-- FILTER SIDEBAR -->
+      <aside class="filter-sidebar" id="filter-sidebar">
+        <div style="display:flex;align-items:center;justify-content:space-between;margin-bottom:20px;">
+          <h3 class="filter-title" style="margin-bottom:0;">Filters</h3>
+          <button id="clear-filters" class="btn btn-ghost btn-sm">Clear All</button>
+        </div>
+
+        <!-- Category -->
+        <div class="filter-section">
+          <div class="filter-section-title">Category <i class="fas fa-chevron-down" style="transition:transform .3s;"></i></div>
+          <div class="filter-options">
+            <label class="filter-option"><input type="checkbox" value="all" checked onchange="applyFilters()" /> All Products</label>
+            <label class="filter-option"><input type="checkbox" value="premium" onchange="applyFilters()" /> Premium Collection</label>
+            <label class="filter-option"><input type="checkbox" value="classic" onchange="applyFilters()" /> Classic Series</label>
+            <label class="filter-option"><input type="checkbox" value="limited" onchange="applyFilters()" /> Limited Edition</label>
+            <label class="filter-option"><input type="checkbox" value="combo" onchange="applyFilters()" /> Combo Sets</label>
+            <label class="filter-option"><input type="checkbox" value="seasonal" onchange="applyFilters()" /> Seasonal Picks</label>
+            <label class="filter-option"><input type="checkbox" value="accessories" onchange="applyFilters()" /> Accessories</label>
+          </div>
+        </div>
+
+        <!-- Price Range -->
+        <div class="filter-section">
+          <div class="filter-section-title">Price Range <i class="fas fa-chevron-down"></i></div>
+          <div style="padding:8px 0;">
+            <div style="display:flex;justify-content:space-between;margin-bottom:10px;font-size:.85rem;color:var(--text-muted);">
+              <span>Rs. <span id="price-min-val">0</span></span>
+              <span>Rs. <span id="price-max-val">20,000</span></span>
+            </div>
+            <input type="range" id="price-max" min="1000" max="20000" step="500" value="20000" style="width:100%;accent-color:var(--neon);" oninput="document.getElementById('price-max-val').textContent=parseInt(this.value).toLocaleString();applyFilters();" />
+          </div>
+        </div>
+
+        <!-- Badge filter -->
+        <div class="filter-section">
+          <div class="filter-section-title">Availability <i class="fas fa-chevron-down"></i></div>
+          <div class="filter-options">
+            <label class="filter-option"><input type="checkbox" value="SALE" onchange="applyFilters()" /> On Sale</label>
+            <label class="filter-option"><input type="checkbox" value="NEW" onchange="applyFilters()" /> New Arrivals</label>
+            <label class="filter-option"><input type="checkbox" value="HOT" onchange="applyFilters()" /> Hot Items</label>
+            <label class="filter-option"><input type="checkbox" value="LIMITED" onchange="applyFilters()" /> Limited Edition</label>
+          </div>
+        </div>
+
+        <!-- Rating filter -->
+        <div class="filter-section">
+          <div class="filter-section-title">Min Rating <i class="fas fa-chevron-down"></i></div>
+          <div class="filter-options">
+            <label class="filter-option"><input type="radio" name="rating" value="0" checked onchange="applyFilters()" /> All Ratings</label>
+            <label class="filter-option"><input type="radio" name="rating" value="4" onchange="applyFilters()" /> ★ 4.0 & above</label>
+            <label class="filter-option"><input type="radio" name="rating" value="4.5" onchange="applyFilters()" /> ★ 4.5 & above</label>
+            <label class="filter-option"><input type="radio" name="rating" value="4.8" onchange="applyFilters()" /> ★ 4.8 & above</label>
+          </div>
+        </div>
+      </aside>
+
+      <!-- PRODUCT AREA -->
+      <div>
+        <!-- Toolbar -->
+        <div class="shop-toolbar">
+          <span class="shop-count" id="product-count">Showing all 12 products</span>
+          <select class="sort-select" id="sort-select" onchange="applyFilters()">
+            <option value="default">Sort by: Featured</option>
+            <option value="price-asc">Price: Low to High</option>
+            <option value="price-desc">Price: High to Low</option>
+            <option value="rating">Top Rated</option>
+            <option value="reviews">Most Reviewed</option>
+          </select>
+        </div>
+
+        <!-- Active filter chips -->
+        <div class="active-filters" id="active-filters" style="display:none;"></div>
+
+        <!-- Product Grid -->
+        <div class="product-grid product-grid-3" id="shop-product-grid"></div>
+
+        <!-- Load More -->
+        <div style="text-align:center;margin-top:48px;" id="load-more-wrap">
+          <button class="btn btn-outline" id="load-more-btn" onclick="loadMore()">
+            Load More <i class="fas fa-arrow-down"></i>
+          </button>
+        </div>
+
+        <!-- No results -->
+        <div id="no-results" style="display:none;text-align:center;padding:80px 24px;">
+          <div style="font-size:4rem;margin-bottom:16px;">🔍</div>
+          <h3 style="margin-bottom:8px;">No products found</h3>
+          <p style="color:var(--text-muted);margin-bottom:24px;">Try adjusting your filters or search for something else.</p>
+          <button class="btn btn-neon" onclick="document.getElementById('clear-filters').click()">Clear Filters</button>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- FOOTER -->
+<footer id="footer" style="margin-top:0;">
+  <div class="container">
+    <div class="footer-grid">
+      <div><span class="footer-logo">RoyX</span><p class="footer-tagline">Crafting premium fashion that tells your story.</p><div class="footer-socials"><a href="#" class="social-btn"><i class="fab fa-instagram"></i></a><a href="#" class="social-btn"><i class="fab fa-facebook-f"></i></a><a href="#" class="social-btn"><i class="fab fa-whatsapp"></i></a></div></div>
+      <div><div class="footer-col-title">Collections</div><ul class="footer-links"><li><a href="shop.html?cat=premium">Premium</a></li><li><a href="shop.html?cat=classic">Classic</a></li><li><a href="shop.html?cat=limited">Limited Edition</a></li><li><a href="shop.html?cat=combo">Combo Sets</a></li></ul></div>
+      <div><div class="footer-col-title">Help</div><ul class="footer-links"><li><a href="#">Size Guide</a></li><li><a href="#">Returns</a></li><li><a href="contact.html">Contact</a></li><li><a href="#">FAQ</a></li></ul></div>
+      <div><div class="footer-col-title">Contact</div><ul class="footer-links" style="gap:10px;"><li style="color:var(--text-muted);font-size:.9rem;">hello@royx.pk</li><li style="color:var(--text-muted);font-size:.9rem;">+92 300 000 0000</li></ul></div>
+    </div>
+    <div class="footer-bottom"><div class="footer-copy">© 2026 <span>RoyX</span>. All rights reserved.</div></div>
+  </div>
+</footer>
+
+<a href="https://wa.me/923000000000" class="wa-float"><i class="fab fa-whatsapp"></i></a>
+
+<script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js"></script>
+<script src="assets/js/cart.js"></script>
+<script src="assets/js/floating.js"></script>
+<script src="assets/js/animations.js"></script>
+<script src="assets/js/main.js"></script>
+
+<script>
+// Shop-specific filter logic
+let allProducts = [...PRODUCTS];
+let displayed   = 8;
+
+function applyFilters() {
+  const categories = [...document.querySelectorAll('.filter-section input[type=checkbox][value]:checked')]
+    .map(c => c.value).filter(v => v !== 'all');
+  const allCat     = document.querySelector('input[value="all"]')?.checked;
+  const maxPrice   = parseInt(document.getElementById('price-max')?.value || 20000);
+  const badges     = [...document.querySelectorAll('.filter-section input[value="SALE"], .filter-section input[value="NEW"], .filter-section input[value="HOT"], .filter-section input[value="LIMITED"]')]
+    .filter(c => c.checked).map(c => c.value);
+  const minRating  = parseFloat(document.querySelector('input[name="rating"]:checked')?.value || 0);
+  const sortBy     = document.getElementById('sort-select')?.value || 'default';
+
+  const sourceProducts = typeof getActiveProducts === 'function' ? getActiveProducts() : PRODUCTS;
+
+  let filtered = sourceProducts.filter(p => {
+    if (!allCat && categories.length && !categories.includes(p.category)) return false;
+    if (p.price > maxPrice) return false;
+    if (badges.length && !badges.includes(p.badge)) return false;
+    if (p.rating < minRating) return false;
+    return true;
+  });
+
+  if (sortBy === 'price-asc')  filtered.sort((a,b) => a.price - b.price);
+  if (sortBy === 'price-desc') filtered.sort((a,b) => b.price - a.price);
+  if (sortBy === 'rating')     filtered.sort((a,b) => b.rating - a.rating);
+  if (sortBy === 'reviews')    filtered.sort((a,b) => b.reviews - a.reviews);
+
+  allProducts = filtered;
+  displayed = 8;
+  renderGrid();
+}
+
+function renderGrid() {
+  const grid = document.getElementById('shop-product-grid');
+  const noRes = document.getElementById('no-results');
+  const count = document.getElementById('product-count');
+  const lmWrap = document.getElementById('load-more-wrap');
+
+  if (!allProducts.length) {
+    grid.innerHTML = '';
+    noRes.style.display = 'block';
+    lmWrap.style.display = 'none';
+    count.textContent = 'No products found';
+    return;
+  }
+
+  noRes.style.display = 'none';
+  const slice = allProducts.slice(0, displayed);
+  grid.innerHTML = slice.map(renderProductCard).join('');
+  attachCardListeners(grid);
+  count.textContent = `Showing ${slice.length} of ${allProducts.length} products`;
+  lmWrap.style.display = displayed >= allProducts.length ? 'none' : 'block';
+
+  if (typeof gsap !== 'undefined') {
+    gsap.from(grid.children, { y: 24, stagger: .06, duration: .5, ease: 'power2.out' });
+  }
+}
+
+function loadMore() {
+  displayed += 4;
+  const grid = document.getElementById('shop-product-grid');
+  const newSlice = allProducts.slice(displayed - 4, displayed);
+  const temp = document.createElement('div');
+  temp.innerHTML = newSlice.map(renderProductCard).join('');
+  while (temp.firstChild) grid.appendChild(temp.firstChild);
+  attachCardListeners(grid);
+
+  const newCards = [...grid.children].slice(-newSlice.length);
+  if (typeof gsap !== 'undefined') {
+    gsap.from(newCards, { y: 24, stagger: .08, duration: .5, ease: 'power2.out' });
+  }
+
+  document.getElementById('product-count').textContent = `Showing ${Math.min(displayed, allProducts.length)} of ${allProducts.length} products`;
+  if (displayed >= allProducts.length) document.getElementById('load-more-wrap').style.display = 'none';
+}
+
+document.getElementById('clear-filters')?.addEventListener('click', () => {
+  document.querySelectorAll('.filter-section input').forEach(i => {
+    if (i.type === 'checkbox') i.checked = i.value === 'all';
+    if (i.type === 'radio' && i.value === '0') i.checked = true;
+  });
+  const maxInput = document.getElementById('price-max');
+  if (maxInput) { maxInput.value = 20000; document.getElementById('price-max-val').textContent = '20,000'; }
+  document.getElementById('sort-select').value = 'default';
+  applyFilters();
+});
+
+// Mobile filter toggle
+const ftBtn = document.getElementById('filter-toggle-btn');
+const sidebar = document.getElementById('filter-sidebar');
+if (ftBtn) {
+  if (window.innerWidth <= 1024) ftBtn.style.display = 'flex';
+  ftBtn.addEventListener('click', () => {
+    const open = sidebar.classList.toggle('open');
+    sidebar.style.display = open ? 'block' : '';
+  });
+}
+
+// Parse URL params
+const params = new URLSearchParams(location.search);
+if (params.get('cat')) {
+  const cat = params.get('cat');
+  document.querySelectorAll('.filter-section input[type=checkbox]').forEach(i => {
+    i.checked = i.value === cat;
+  });
+}
+if (params.get('sort') === 'sale')     document.querySelectorAll('input[value="SALE"]').forEach(i => i.checked = true);
+if (params.get('sort') === 'new')      document.getElementById('sort-select').value = 'default';
+if (params.get('sort') === 'top')      document.getElementById('sort-select').value = 'rating';
+if (params.get('sort') === 'popular')  document.getElementById('sort-select').value = 'reviews';
+
+applyFilters();
+</script>
+</body>
+</html>

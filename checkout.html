@@ -1,0 +1,302 @@
+<!DOCTYPE html>
+<html lang="en" class="">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Checkout — RoyX</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Raleway:wght@300;400;500;600;700;800;900&family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" />
+  <link rel="stylesheet" href="assets/css/main.css" />
+  <link rel="stylesheet" href="assets/css/animations.css" />
+  <script>if(localStorage.getItem('royx-theme')==='light')document.documentElement.classList.add('light-mode');</script>
+</head>
+<body>
+
+<div class="announcement-bar">
+  <div class="announcement-track"><div class="announcement-inner">
+    <span class="announcement-item">🔒 Secure Checkout <span class="sep">|</span> Free Delivery over Rs. 10,000 <span class="sep">|</span> 30-Day Returns</span>
+    <span class="announcement-item">🔒 Secure Checkout <span class="sep">|</span> Free Delivery over Rs. 10,000 <span class="sep">|</span> 30-Day Returns</span>
+  </div></div>
+</div>
+
+<nav id="navbar">
+  <div class="container nav-inner">
+    <a href="index.html" class="nav-logo">RoyX</a>
+    <div style="display:flex;align-items:center;gap:24px;color:var(--text-muted);font-size:.85rem;">
+      <span><i class="fas fa-lock" style="color:var(--neon);margin-right:6px;"></i>Secure Checkout</span>
+      <span style="display:flex;gap:6px;">
+        <span class="payment-icon">Visa</span><span class="payment-icon">MC</span><span class="payment-icon">EasyPaisa</span><span class="payment-icon">COD</span>
+      </span>
+    </div>
+    <div class="nav-actions">
+      <button class="nav-icon-btn" id="theme-toggle">
+        <i class="fas fa-sun theme-icon-sun"></i>
+        <i class="fas fa-moon theme-icon-moon" style="display:none;"></i>
+      </button>
+      <a href="cart.html" class="nav-icon-btn"><i class="fas fa-arrow-left"></i></a>
+    </div>
+  </div>
+</nav>
+
+<!-- STEPS BAR -->
+<div style="background:var(--surface);border-bottom:1px solid var(--border);padding:16px 0;">
+  <div class="container">
+    <div style="display:flex;align-items:center;gap:0;max-width:500px;margin:0 auto;">
+      <div style="display:flex;align-items:center;gap:8px;flex:1;">
+        <div style="width:28px;height:28px;border-radius:50%;background:var(--accent);color:white;display:flex;align-items:center;justify-content:center;font-size:.75rem;font-weight:700;">1</div>
+        <span style="font-size:.85rem;font-weight:600;color:var(--text);">Details</span>
+      </div>
+      <div style="flex:1;height:1px;background:var(--border);"></div>
+      <div style="display:flex;align-items:center;gap:8px;flex:1;justify-content:center;">
+        <div style="width:28px;height:28px;border-radius:50%;background:var(--border);color:var(--text-muted);display:flex;align-items:center;justify-content:center;font-size:.75rem;font-weight:700;">2</div>
+        <span style="font-size:.85rem;color:var(--text-muted);">Payment</span>
+      </div>
+      <div style="flex:1;height:1px;background:var(--border);"></div>
+      <div style="display:flex;align-items:center;gap:8px;flex:1;justify-content:flex-end;">
+        <div style="width:28px;height:28px;border-radius:50%;background:var(--border);color:var(--text-muted);display:flex;align-items:center;justify-content:center;font-size:.75rem;font-weight:700;">3</div>
+        <span style="font-size:.85rem;color:var(--text-muted);">Confirm</span>
+      </div>
+    </div>
+  </div>
+</div>
+
+<section class="section">
+  <div class="container">
+
+    <!-- SUCCESS STATE -->
+    <div id="order-success" style="display:none;text-align:center;max-width:560px;margin:0 auto;padding:60px 24px;">
+      <div style="width:80px;height:80px;border-radius:50%;background:rgba(56,239,125,.12);border:2px solid #38EF7D;display:flex;align-items:center;justify-content:center;font-size:2rem;margin:0 auto 24px;">✓</div>
+      <h2 style="font-family:'Raleway',sans-serif;font-size:2rem;font-weight:800;margin-bottom:12px;">Order Placed!</h2>
+      <p style="color:var(--text-muted);margin-bottom:8px;">Thank you for your order. We've received your details and will contact you shortly to confirm.</p>
+      <p id="success-order-id" style="color:var(--neon-gold);font-weight:700;font-size:1rem;margin-bottom:32px;"></p>
+      <div style="background:var(--card);border:1px solid var(--border);border-radius:14px;padding:20px;text-align:left;margin-bottom:28px;">
+        <div style="font-size:.78rem;font-weight:700;text-transform:uppercase;letter-spacing:1px;color:var(--text-muted);margin-bottom:12px;">What Happens Next</div>
+        <div style="display:flex;flex-direction:column;gap:10px;">
+          <div style="display:flex;gap:12px;font-size:.88rem;color:var(--text-muted);"><span style="color:var(--accent);font-weight:700;width:20px;">1.</span>We'll call to confirm your order within 2 hours</div>
+          <div style="display:flex;gap:12px;font-size:.88rem;color:var(--text-muted);"><span style="color:var(--accent);font-weight:700;width:20px;">2.</span>Package dispatched within 24 hours</div>
+          <div style="display:flex;gap:12px;font-size:.88rem;color:var(--text-muted);"><span style="color:var(--accent);font-weight:700;width:20px;">3.</span>Delivery in 3–5 business days</div>
+        </div>
+      </div>
+      <div style="display:flex;gap:12px;justify-content:center;flex-wrap:wrap;">
+        <a href="index.html" class="btn btn-neon"><i class="fas fa-home"></i> Back to Home</a>
+        <a href="shop.html" class="btn btn-outline"><i class="fas fa-shopping-bag"></i> Continue Shopping</a>
+      </div>
+    </div>
+
+    <!-- CHECKOUT LAYOUT -->
+    <div id="checkout-layout" style="display:grid;grid-template-columns:1fr 380px;gap:40px;align-items:start;">
+
+      <!-- FORM -->
+      <div>
+        <h1 style="font-family:'Raleway',sans-serif;font-size:1.8rem;font-weight:800;margin-bottom:32px;">Shipping Details</h1>
+
+        <form id="checkout-form" novalidate>
+          <!-- Contact -->
+          <div style="background:var(--card);border:1px solid var(--border);border-radius:16px;padding:28px;margin-bottom:20px;">
+            <h3 style="font-size:1rem;font-weight:700;margin-bottom:20px;display:flex;align-items:center;gap:8px;"><i class="fas fa-user" style="color:var(--accent);"></i> Contact Information</h3>
+            <div style="display:grid;grid-template-columns:1fr 1fr;gap:16px;">
+              <div class="form-group">
+                <label class="form-label">First Name *</label>
+                <input class="form-input" id="fname" type="text" placeholder="Ahmed" required />
+              </div>
+              <div class="form-group">
+                <label class="form-label">Last Name *</label>
+                <input class="form-input" id="lname" type="text" placeholder="Khan" required />
+              </div>
+            </div>
+            <div class="form-group" style="margin-top:16px;">
+              <label class="form-label">Email Address *</label>
+              <input class="form-input" id="email" type="email" placeholder="ahmed@example.com" required />
+            </div>
+            <div class="form-group" style="margin-top:16px;">
+              <label class="form-label">Phone Number *</label>
+              <input class="form-input" id="phone" type="tel" placeholder="+92 300 000 0000" required />
+            </div>
+          </div>
+
+          <!-- Shipping Address -->
+          <div style="background:var(--card);border:1px solid var(--border);border-radius:16px;padding:28px;margin-bottom:20px;">
+            <h3 style="font-size:1rem;font-weight:700;margin-bottom:20px;display:flex;align-items:center;gap:8px;"><i class="fas fa-map-marker-alt" style="color:var(--accent);"></i> Shipping Address</h3>
+            <div class="form-group">
+              <label class="form-label">Street Address *</label>
+              <input class="form-input" id="address" type="text" placeholder="House #123, Street 4, Sector F" required />
+            </div>
+            <div style="display:grid;grid-template-columns:1fr 1fr;gap:16px;margin-top:16px;">
+              <div class="form-group">
+                <label class="form-label">City *</label>
+                <input class="form-input" id="city" type="text" placeholder="Karachi" required />
+              </div>
+              <div class="form-group">
+                <label class="form-label">Province</label>
+                <select class="form-select" id="province">
+                  <option value="Sindh">Sindh</option>
+                  <option value="Punjab">Punjab</option>
+                  <option value="KPK">KPK</option>
+                  <option value="Balochistan">Balochistan</option>
+                  <option value="ICT">Islamabad (ICT)</option>
+                  <option value="AJK">AJK</option>
+                  <option value="GB">Gilgit-Baltistan</option>
+                </select>
+              </div>
+            </div>
+            <div class="form-group" style="margin-top:16px;">
+              <label class="form-label">Delivery Notes (Optional)</label>
+              <textarea class="form-textarea" id="notes" placeholder="Any special delivery instructions..." style="min-height:80px;resize:none;"></textarea>
+            </div>
+          </div>
+
+          <!-- Payment Method -->
+          <div style="background:var(--card);border:1px solid var(--border);border-radius:16px;padding:28px;margin-bottom:24px;">
+            <h3 style="font-size:1rem;font-weight:700;margin-bottom:20px;display:flex;align-items:center;gap:8px;"><i class="fas fa-credit-card" style="color:var(--accent);"></i> Payment Method</h3>
+            <div style="display:flex;flex-direction:column;gap:10px;">
+              <label style="display:flex;align-items:center;gap:14px;background:var(--bg);border:2px solid var(--accent);border-radius:12px;padding:14px 18px;cursor:pointer;">
+                <input type="radio" name="payment" value="COD" checked style="accent-color:var(--accent);" />
+                <div><div style="font-weight:700;font-size:.92rem;">Cash on Delivery</div><div style="font-size:.78rem;color:var(--text-muted);">Pay when your order arrives</div></div>
+                <span class="payment-icon" style="margin-left:auto;">COD</span>
+              </label>
+              <label style="display:flex;align-items:center;gap:14px;background:var(--bg);border:1px solid var(--border);border-radius:12px;padding:14px 18px;cursor:pointer;" id="ep-label">
+                <input type="radio" name="payment" value="EasyPaisa" style="accent-color:var(--accent);" />
+                <div><div style="font-weight:700;font-size:.92rem;">EasyPaisa</div><div style="font-size:.78rem;color:var(--text-muted);">Mobile wallet payment</div></div>
+                <span class="payment-icon" style="margin-left:auto;">EP</span>
+              </label>
+              <label style="display:flex;align-items:center;gap:14px;background:var(--bg);border:1px solid var(--border);border-radius:12px;padding:14px 18px;cursor:pointer;" id="jc-label">
+                <input type="radio" name="payment" value="JazzCash" style="accent-color:var(--accent);" />
+                <div><div style="font-weight:700;font-size:.92rem;">JazzCash</div><div style="font-size:.78rem;color:var(--text-muted);">Mobile wallet payment</div></div>
+                <span class="payment-icon" style="margin-left:auto;">JC</span>
+              </label>
+            </div>
+          </div>
+
+          <button type="submit" class="btn btn-neon btn-full btn-lg" id="place-order-btn">
+            <span id="place-order-text"><i class="fas fa-lock"></i> Place Order</span>
+            <span id="place-order-spin" style="display:none;width:20px;height:20px;border:2px solid rgba(255,255,255,.3);border-top-color:white;border-radius:50%;animation:loadingSpin .8s linear infinite;"></span>
+          </button>
+          <p style="text-align:center;font-size:.78rem;color:var(--text-muted);margin-top:10px;"><i class="fas fa-lock" style="color:var(--accent);"></i> Your data is 100% secure. We never share your information.</p>
+        </form>
+      </div>
+
+      <!-- ORDER SUMMARY -->
+      <div>
+        <div style="background:var(--card);border:1px solid var(--border);border-radius:16px;padding:24px;position:sticky;top:90px;">
+          <h3 style="font-size:1rem;font-weight:700;margin-bottom:20px;">Order Summary</h3>
+          <div id="checkout-items" style="display:flex;flex-direction:column;gap:14px;margin-bottom:20px;max-height:320px;overflow-y:auto;"></div>
+          <div style="border-top:1px solid var(--border);padding-top:16px;">
+            <div style="display:flex;justify-content:space-between;font-size:.9rem;color:var(--text-muted);margin-bottom:8px;"><span>Subtotal</span><span id="co-subtotal">Rs. 0</span></div>
+            <div style="display:flex;justify-content:space-between;font-size:.9rem;color:var(--text-muted);margin-bottom:16px;"><span>Shipping</span><span id="co-shipping" style="color:#38EF7D;">FREE</span></div>
+            <div style="display:flex;justify-content:space-between;font-size:1.1rem;font-weight:800;border-top:1px solid var(--border);padding-top:12px;"><span>Total</span><span id="co-total" style="color:var(--accent);">Rs. 0</span></div>
+          </div>
+          <div style="margin-top:16px;background:rgba(56,239,125,.06);border:1px solid rgba(56,239,125,.2);border-radius:10px;padding:12px;font-size:.8rem;color:#38EF7D;display:flex;align-items:center;gap:8px;">
+            <i class="fas fa-shield-alt"></i> Buyer protection included on all orders
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
+<script src="assets/js/cart.js"></script>
+<script src="assets/js/main.js"></script>
+<script>
+// Render order summary
+function renderCheckoutSummary() {
+  const items = RoyXCart.getItems();
+  const container = document.getElementById('checkout-items');
+
+  if (!items.length) {
+    window.location.href = 'cart.html';
+    return;
+  }
+
+  container.innerHTML = items.map(item => `
+    <div style="display:flex;gap:12px;align-items:center;">
+      <div style="width:56px;height:70px;border-radius:8px;overflow:hidden;background:var(--bg);flex-shrink:0;">
+        <img src="${item.img || ''}" style="width:100%;height:100%;object-fit:cover;" alt="${item.name}" />
+      </div>
+      <div style="flex:1;">
+        <div style="font-size:.85rem;font-weight:600;margin-bottom:2px;">${item.name}</div>
+        <div style="font-size:.75rem;color:var(--text-muted);">Size: ${item.size || 'M'} · Qty: ${item.qty}</div>
+      </div>
+      <div style="font-weight:700;font-size:.9rem;">Rs. ${(item.price * item.qty).toLocaleString()}</div>
+    </div>
+  `).join('');
+
+  document.getElementById('co-subtotal').textContent = `Rs. ${RoyXCart.subtotal().toLocaleString()}`;
+  const ship = RoyXCart.shipping();
+  const shipEl = document.getElementById('co-shipping');
+  shipEl.textContent = ship === 0 ? 'FREE' : `Rs. ${ship}`;
+  shipEl.style.color = ship === 0 ? '#38EF7D' : 'var(--text-muted)';
+  document.getElementById('co-total').textContent = `Rs. ${RoyXCart.total().toLocaleString()}`;
+}
+
+renderCheckoutSummary();
+
+// Highlight selected payment
+document.querySelectorAll('input[name="payment"]').forEach(radio => {
+  radio.addEventListener('change', () => {
+    document.querySelectorAll('label[id]').forEach(l => { l.style.border = '1px solid var(--border)'; });
+    const label = radio.closest('label');
+    if (label && label.id) label.style.border = '2px solid var(--accent)';
+  });
+});
+
+// Form submit
+document.getElementById('checkout-form').addEventListener('submit', async function(e) {
+  e.preventDefault();
+
+  const required = ['fname', 'lname', 'email', 'phone', 'address', 'city'];
+  let valid = true;
+
+  required.forEach(id => {
+    const el = document.getElementById(id);
+    el.classList.remove('error');
+    if (!el.value.trim()) {
+      el.classList.add('error');
+      if (typeof gsap !== 'undefined') gsap.fromTo(el, {x:-6},{x:0,duration:.4,ease:'elastic.out(1,.5)',clearProps:'x'});
+      valid = false;
+    }
+  });
+
+  if (!valid) return;
+
+  const btn = document.getElementById('place-order-btn');
+  document.getElementById('place-order-text').style.display = 'none';
+  document.getElementById('place-order-spin').style.display = 'block';
+  btn.disabled = true;
+
+  await new Promise(r => setTimeout(r, 1500));
+
+  const payment = document.querySelector('input[name="payment"]:checked')?.value || 'COD';
+  const order = saveOrder({
+    customer: {
+      name: `${document.getElementById('fname').value} ${document.getElementById('lname').value}`.trim(),
+      email: document.getElementById('email').value,
+      phone: document.getElementById('phone').value,
+      address: document.getElementById('address').value,
+      city: document.getElementById('city').value,
+      province: document.getElementById('province').value,
+      notes: document.getElementById('notes').value
+    },
+    items: RoyXCart.getItems(),
+    subtotal: RoyXCart.subtotal(),
+    shipping: RoyXCart.shipping(),
+    total: RoyXCart.total(),
+    payment
+  });
+
+  RoyXCart.clear();
+
+  document.getElementById('checkout-layout').style.display = 'none';
+  const success = document.getElementById('order-success');
+  success.style.display = 'block';
+  if (order) document.getElementById('success-order-id').textContent = `Order ID: ${order.id}`;
+
+  if (typeof gsap !== 'undefined') {
+    gsap.from(success, { opacity: 0, y: 30, duration: 0.6, ease: 'power3.out' });
+  }
+});
+</script>
+</body>
+</html>

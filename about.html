@@ -1,0 +1,246 @@
+<!DOCTYPE html>
+<html lang="en" class="">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="About RoyX — Our story, our values, our commitment to premium fashion." />
+  <title>About Us — RoyX</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Raleway:wght@300;400;500;600;700;800;900&family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" />
+  <link rel="stylesheet" href="assets/css/main.css" />
+  <link rel="stylesheet" href="assets/css/animations.css" />
+  <script>if(localStorage.getItem('royx-theme')==='light')document.documentElement.classList.add('light-mode');</script>
+</head>
+<body>
+
+<!-- ANNOUNCEMENT BAR -->
+<div class="announcement-bar">
+  <div class="announcement-track">
+    <div class="announcement-inner">
+      <span class="announcement-item">✨ FREE DELIVERY on orders above Rs. 10,000 <span class="sep">|</span> Use Code ROYX20 for 20% OFF ✨</span>
+      <span class="announcement-item">✨ FREE DELIVERY on orders above Rs. 10,000 <span class="sep">|</span> Use Code ROYX20 for 20% OFF ✨</span>
+    </div>
+  </div>
+</div>
+
+<!-- NAVBAR -->
+<nav id="navbar">
+  <div class="container nav-inner">
+    <a href="index.html" class="nav-logo">RoyX</a>
+    <ul class="nav-menu">
+      <li class="nav-item"><a href="index.html" class="nav-link">Home</a></li>
+      <li class="nav-item"><a href="shop.html" class="nav-link">Shop All</a></li>
+      <li class="nav-item"><a href="about.html" class="nav-link active">About</a></li>
+      <li class="nav-item"><a href="contact.html" class="nav-link">Contact</a></li>
+    </ul>
+    <div class="nav-actions">
+      <button class="nav-icon-btn" id="theme-toggle">
+        <i class="fas fa-sun theme-icon-sun"></i>
+        <i class="fas fa-moon theme-icon-moon" style="display:none;"></i>
+      </button>
+      <a href="cart.html" class="nav-icon-btn" style="position:relative;"><i class="fas fa-shopping-bag"></i><span class="cart-badge">0</span></a>
+      <button class="hamburger"><span></span><span></span><span></span></button>
+    </div>
+  </div>
+</nav>
+
+<div class="mobile-nav-overlay">
+  <a href="index.html" class="mobile-nav-link">Home</a>
+  <a href="shop.html" class="mobile-nav-link">Shop All</a>
+  <a href="about.html" class="mobile-nav-link">About</a>
+  <a href="contact.html" class="mobile-nav-link">Contact</a>
+  <a href="cart.html" class="mobile-nav-link">Cart 🛒</a>
+</div>
+
+<!-- HERO BANNER -->
+<div style="background:var(--gradient);min-height:500px;display:flex;align-items:center;position:relative;overflow:hidden;">
+  <div style="position:absolute;inset:0;background:radial-gradient(ellipse at 30% 50%,rgba(0,212,255,.1) 0%,transparent 60%);pointer-events:none;"></div>
+  <canvas id="hero-canvas" style="position:absolute;inset:0;width:100%;height:100%;pointer-events:none;opacity:.4;"></canvas>
+
+  <!-- Floating sparkles -->
+  <span style="position:absolute;top:15%;right:15%;font-size:2.5rem;color:rgba(255,215,0,.5);pointer-events:none;animation:floatUp 4s ease-in-out infinite;">✦</span>
+  <span style="position:absolute;bottom:25%;right:30%;font-size:1.5rem;color:rgba(191,90,242,.5);pointer-events:none;animation:floatUp 5s ease-in-out infinite;animation-delay:-2s;">✧</span>
+  <span style="position:absolute;top:40%;right:8%;font-size:1rem;color:rgba(0,212,255,.5);pointer-events:none;animation:floatUp 3s ease-in-out infinite;animation-delay:-1s;">★</span>
+
+  <div class="container" style="position:relative;z-index:1;padding:80px 24px;">
+    <div style="max-width:700px;">
+      <div style="font-size:.75rem;font-weight:700;letter-spacing:2.5px;text-transform:uppercase;color:rgba(255,255,255,.7);margin-bottom:16px;">Est. 2020</div>
+      <h1 style="font-family:'Playfair Display',serif;font-size:clamp(2.5rem,6vw,5rem);font-weight:900;color:white;line-height:1.05;margin-bottom:24px;">
+        Crafting Digital<br />
+        <span style="background:linear-gradient(135deg,#FFD700,#FFA500);-webkit-background-clip:text;-webkit-text-fill-color:transparent;background-clip:text;">Excellence</span>
+      </h1>
+      <p style="color:rgba(255,255,255,.85);font-size:1.1rem;line-height:1.8;max-width:560px;">Born from a passion for premium quality and timeless design, RoyX has been redefining fashion standards since 2020. We believe every piece tells a story.</p>
+      <div style="display:flex;align-items:center;gap:8px;margin-top:16px;font-size:.85rem;color:rgba(255,255,255,.6);">
+        <a href="index.html" style="color:rgba(255,255,255,.6);">Home</a><span>/</span><span style="color:white;font-weight:600;">About</span>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- BRAND STORY -->
+<section class="section" style="background:var(--surface);">
+  <div class="container">
+    <div style="display:grid;grid-template-columns:1fr 1fr;gap:80px;align-items:center;" class="animate-up">
+      <div>
+        <span class="section-label">Our Story</span>
+        <h2 style="font-family:'Playfair Display',serif;font-size:clamp(2rem,3.5vw,2.8rem);font-weight:800;margin-bottom:20px;line-height:1.2;">From a Vision to a Movement</h2>
+        <p style="color:var(--text-muted);font-size:1rem;line-height:1.85;margin-bottom:20px;">RoyX was founded with a single conviction: that premium quality should not be a privilege. In 2020, our founder set out to create a brand that merges meticulous craftsmanship with contemporary design — making luxury accessible to everyone who refuses to settle.</p>
+        <p style="color:var(--text-muted);font-size:1rem;line-height:1.85;margin-bottom:32px;">What began as a small workshop in Karachi has grown into one of Pakistan's most trusted fashion brands, with thousands of loyal customers across the country and beyond.</p>
+
+        <blockquote style="border-left:3px solid var(--neon);padding-left:24px;margin:0 0 32px;">
+          <p style="font-family:'Playfair Display',serif;font-size:1.2rem;font-style:italic;color:var(--text);line-height:1.6;">"We don't just sell products. We create experiences that you wear with pride."</p>
+          <footer style="margin-top:10px;font-size:.85rem;color:var(--text-muted);">— Founder, RoyX</footer>
+        </blockquote>
+
+        <a href="shop.html" class="btn btn-neon">Explore Collections <i class="fas fa-arrow-right"></i></a>
+      </div>
+
+      <div style="position:relative;">
+        <div style="width:100%;aspect-ratio:4/5;border-radius:24px;background:var(--gradient);overflow:hidden;position:relative;box-shadow:0 20px 60px rgba(0,180,216,.2);">
+          <img src="https://picsum.photos/seed/royx-about/600/750" alt="RoyX Brand" style="width:100%;height:100%;object-fit:cover;opacity:.6;mix-blend-mode:luminosity;" loading="lazy" />
+          <div style="position:absolute;inset:0;background:linear-gradient(135deg,rgba(3,4,90,.6),rgba(0,119,182,.3));display:flex;align-items:center;justify-content:center;">
+            <div style="text-align:center;color:white;">
+              <div style="font-size:5rem;margin-bottom:8px;">👑</div>
+              <div style="font-family:'Playfair Display',serif;font-size:1.5rem;font-weight:700;">RoyX</div>
+              <div style="font-size:.85rem;opacity:.8;">Est. 2020</div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Floating badges -->
+        <div style="position:absolute;top:-20px;right:-20px;background:var(--card);border:1px solid var(--border);border-radius:16px;padding:16px 20px;box-shadow:0 10px 30px rgba(0,0,0,.3);animation:floatUp 4s ease-in-out infinite;">
+          <div style="font-size:1.8rem;font-weight:900;background:var(--gradient-text);-webkit-background-clip:text;-webkit-text-fill-color:transparent;background-clip:text;">10K+</div>
+          <div style="font-size:.78rem;color:var(--text-muted);">Happy Customers</div>
+        </div>
+        <div style="position:absolute;bottom:-20px;left:-20px;background:var(--card);border:1px solid var(--border);border-radius:16px;padding:16px 20px;box-shadow:0 10px 30px rgba(0,0,0,.3);animation:floatUp 5s ease-in-out infinite;animation-delay:-2s;">
+          <div style="font-size:1.8rem;font-weight:900;color:var(--neon-gold);">★ 4.9</div>
+          <div style="font-size:.78rem;color:var(--text-muted);">Average Rating</div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- STATS BAR -->
+<div class="stats-bar">
+  <div class="container">
+    <div class="stats-grid">
+      <div>
+        <span class="stat-number" data-count="10000" data-suffix="+">0+</span>
+        <div class="stat-label-about">Happy Customers</div>
+      </div>
+      <div>
+        <span class="stat-number" data-count="500" data-suffix="+">0+</span>
+        <div class="stat-label-about">Products Created</div>
+      </div>
+      <div>
+        <span class="stat-number" data-count="5" data-suffix="+">0+</span>
+        <div class="stat-label-about">Years of Excellence</div>
+      </div>
+      <div>
+        <span class="stat-number" data-count="50" data-suffix="+">0+</span>
+        <div class="stat-label-about">Cities We Deliver To</div>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- VALUES -->
+<section class="section">
+  <div class="container">
+    <div class="section-heading center animate-up">
+      <span class="section-label">What Drives Us</span>
+      <h2 class="section-title">Our Core Values <span class="underline-draw"></span></h2>
+      <p class="section-sub">Everything we make and every decision we take is guided by these principles.</p>
+    </div>
+    <div class="value-grid stagger-grid">
+      <div class="value-card">
+        <div class="value-icon">🎯</div>
+        <div class="value-title">Precision Craftsmanship</div>
+        <div class="value-desc">Every stitch, every seam, every detail is executed with surgical precision. We don't do "good enough."</div>
+      </div>
+      <div class="value-card">
+        <div class="value-icon">🌿</div>
+        <div class="value-title">Ethical Production</div>
+        <div class="value-desc">Fair wages, safe working conditions, and ethical sourcing of materials. Our values extend to every link in our chain.</div>
+      </div>
+      <div class="value-card">
+        <div class="value-icon">💫</div>
+        <div class="value-title">Timeless Design</div>
+        <div class="value-desc">We design pieces that transcend seasonal trends — items you'll cherish for years, not months.</div>
+      </div>
+      <div class="value-card">
+        <div class="value-icon">🤝</div>
+        <div class="value-title">Customer First</div>
+        <div class="value-desc">Your satisfaction is our obsession. From pre-purchase to post-delivery, we're with you every step of the way.</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- INSTAGRAM GRID PLACEHOLDER -->
+<section class="section" style="background:var(--surface);">
+  <div class="container">
+    <div class="section-heading center animate-up">
+      <span class="section-label">@RoyXOfficial</span>
+      <h2 class="section-title">Follow Our Journey <span class="underline-draw"></span></h2>
+      <p class="section-sub">Join thousands of RoyX fans on Instagram for daily inspiration, behind-the-scenes and exclusive drops.</p>
+    </div>
+    <div style="display:grid;grid-template-columns:repeat(6,1fr);gap:8px;border-radius:16px;overflow:hidden;" class="stagger-grid">
+      <div style="aspect-ratio:1;background:linear-gradient(135deg,#03045A,#0077B6);display:flex;align-items:center;justify-content:center;font-size:2rem;cursor:pointer;position:relative;overflow:hidden;"><span style="z-index:1;">📸</span></div>
+      <div style="aspect-ratio:1;background:linear-gradient(135deg,#1a003a,#B400FF);display:flex;align-items:center;justify-content:center;font-size:2rem;cursor:pointer;">💎</div>
+      <div style="aspect-ratio:1;background:linear-gradient(135deg,#1a1000,#FF9632);display:flex;align-items:center;justify-content:center;font-size:2rem;cursor:pointer;">✨</div>
+      <div style="aspect-ratio:1;background:linear-gradient(135deg,#001a10,#38EF7D);display:flex;align-items:center;justify-content:center;font-size:2rem;cursor:pointer;">🌟</div>
+      <div style="aspect-ratio:1;background:linear-gradient(135deg,#1a0010,#F72585);display:flex;align-items:center;justify-content:center;font-size:2rem;cursor:pointer;">👑</div>
+      <div style="aspect-ratio:1;background:var(--gradient);display:flex;align-items:center;justify-content:center;font-size:2rem;cursor:pointer;">🔥</div>
+    </div>
+    <div style="text-align:center;margin-top:24px;">
+      <a href="#" class="btn btn-outline"><i class="fab fa-instagram"></i> Follow @RoyXOfficial</a>
+    </div>
+  </div>
+</section>
+
+<!-- CTA SECTION -->
+<section style="background:var(--gradient);padding:100px 0;text-align:center;position:relative;overflow:hidden;">
+  <div style="position:absolute;inset:0;background:radial-gradient(ellipse at center,rgba(255,255,255,.05) 0%,transparent 70%);pointer-events:none;"></div>
+  <span style="position:absolute;top:20%;left:10%;font-size:3rem;color:rgba(255,255,255,.1);pointer-events:none;animation:floatUp 5s ease-in-out infinite;">✦</span>
+  <span style="position:absolute;bottom:20%;right:10%;font-size:2rem;color:rgba(255,255,255,.1);pointer-events:none;animation:floatUp 4s ease-in-out infinite;animation-delay:-2s;">★</span>
+  <div class="container" style="position:relative;z-index:1;">
+    <div style="font-size:.75rem;font-weight:700;letter-spacing:2.5px;text-transform:uppercase;color:rgba(255,255,255,.7);margin-bottom:16px;">Ready to Elevate?</div>
+    <h2 style="font-family:'Playfair Display',serif;font-size:clamp(2rem,5vw,3.5rem);font-weight:900;color:white;margin-bottom:16px;">Discover Your Perfect Style</h2>
+    <p style="color:rgba(255,255,255,.8);font-size:1.05rem;margin-bottom:36px;max-width:500px;margin-left:auto;margin-right:auto;">Explore our curated collections and find pieces that speak to your unique style.</p>
+    <div style="display:flex;gap:16px;justify-content:center;flex-wrap:wrap;">
+      <a href="shop.html" class="btn btn-lg" style="background:white;color:var(--primary);font-weight:800;"><i class="fas fa-shopping-bag"></i> Shop Now</a>
+      <a href="contact.html" class="btn btn-outline btn-lg" style="border-color:rgba(255,255,255,.5);color:white;">Get In Touch</a>
+    </div>
+  </div>
+</section>
+
+<!-- FOOTER -->
+<footer id="footer">
+  <div class="container">
+    <div class="footer-grid">
+      <div><span class="footer-logo">RoyX</span><p class="footer-tagline">Crafting premium fashion that tells your story.</p><div class="footer-socials"><a href="#" class="social-btn"><i class="fab fa-instagram"></i></a><a href="#" class="social-btn"><i class="fab fa-facebook-f"></i></a><a href="#" class="social-btn"><i class="fab fa-whatsapp"></i></a></div></div>
+      <div><div class="footer-col-title">Collections</div><ul class="footer-links"><li><a href="shop.html?cat=premium">Premium</a></li><li><a href="shop.html?cat=classic">Classic</a></li><li><a href="shop.html?cat=limited">Limited</a></li><li><a href="shop.html?sort=sale">Sale</a></li></ul></div>
+      <div><div class="footer-col-title">Company</div><ul class="footer-links"><li><a href="about.html">About</a></li><li><a href="contact.html">Contact</a></li><li><a href="#">Careers</a></li><li><a href="#">Press</a></li></ul></div>
+      <div><div class="footer-col-title">Contact</div><ul class="footer-links" style="gap:10px;"><li style="color:var(--text-muted);font-size:.9rem;">hello@royx.pk</li><li style="color:var(--text-muted);font-size:.9rem;">+92 300 000 0000</li><li style="color:var(--text-muted);font-size:.9rem;">Karachi, Pakistan</li></ul></div>
+    </div>
+    <div class="footer-bottom"><div class="footer-copy">© 2026 <span>RoyX</span>. All rights reserved. Made with ❤️ in Pakistan</div></div>
+  </div>
+</footer>
+
+<a href="https://wa.me/923000000000" class="wa-float"><i class="fab fa-whatsapp"></i></a>
+
+<script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js"></script>
+<script src="assets/js/cart.js"></script>
+<script src="assets/js/floating.js"></script>
+<script src="assets/js/animations.js"></script>
+<script src="assets/js/main.js"></script>
+<script>
+if (typeof FloatingGraphics !== 'undefined') FloatingGraphics.initParticleCanvas('hero-canvas');
+</script>
+</body>
+</html>
