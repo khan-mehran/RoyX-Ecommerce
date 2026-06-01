@@ -439,7 +439,6 @@ img { max-width: 100%; display: block; }
   position: relative;
   display: flex;
   flex-direction: column;
-  height: 100%;
 }
 
 .product-card:hover {
@@ -536,9 +535,6 @@ img { max-width: 100%; display: block; }
 
 .product-info {
   padding: 16px;
-  display: flex;
-  flex-direction: column;
-  flex: 1;
 }
 
 .product-name {
@@ -571,7 +567,6 @@ img { max-width: 100%; display: block; }
   gap: 8px;
   margin-bottom: 14px;
   flex-wrap: wrap;
-  margin-top: auto;    /* push price+button group to bottom of card */
 }
 
 .price-sale {
@@ -900,7 +895,7 @@ img { max-width: 100%; display: block; }
   display: grid;
   grid-template-columns: repeat(4, 1fr);
   gap: 24px;
-  align-items: stretch;   /* all cards in a row stretch to equal height */
+  align-items: center;
 }
 
 .product-grid-3 {

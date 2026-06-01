@@ -3,7 +3,7 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Shopping Cart — RoyX</title>
+  <title>Shopping Cart — Surmeen</title>
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Raleway:wght@300;400;500;600;700;800;900&family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet" />
@@ -27,7 +27,7 @@
 <!-- NAVBAR -->
 <nav id="navbar">
   <div class="container nav-inner">
-    <a href="index.html" class="nav-logo">RoyX</a>
+    <a href="index.html" class="nav-logo">Surmeen</a>
     <ul class="nav-menu">
       <li class="nav-item"><a href="index.html" class="nav-link">Home</a></li>
       <li class="nav-item"><a href="shop.html" class="nav-link">Shop All</a></li>
@@ -175,12 +175,12 @@
 <footer id="footer">
   <div class="container">
     <div class="footer-grid">
-      <div><span class="footer-logo">RoyX</span><p class="footer-tagline">Crafting premium fashion that tells your story.</p><div class="footer-socials"><a href="#" class="social-btn"><i class="fab fa-instagram"></i></a><a href="#" class="social-btn"><i class="fab fa-facebook-f"></i></a><a href="#" class="social-btn"><i class="fab fa-whatsapp"></i></a></div></div>
+      <div><span class="footer-logo">Surmeen</span><p class="footer-tagline">Crafting premium fashion that tells your story.</p><div class="footer-socials"><a href="#" class="social-btn"><i class="fab fa-instagram"></i></a><a href="#" class="social-btn"><i class="fab fa-facebook-f"></i></a><a href="#" class="social-btn"><i class="fab fa-whatsapp"></i></a></div></div>
       <div><div class="footer-col-title">Shop</div><ul class="footer-links"><li><a href="shop.html?cat=premium">Premium</a></li><li><a href="shop.html?cat=classic">Classic</a></li><li><a href="shop.html?cat=limited">Limited</a></li></ul></div>
       <div><div class="footer-col-title">Help</div><ul class="footer-links"><li><a href="#">Returns</a></li><li><a href="contact.html">Contact</a></li><li><a href="#">FAQ</a></li></ul></div>
       <div><div class="footer-col-title">Contact</div><ul class="footer-links" style="gap:10px;"><li style="color:var(--text-muted);font-size:.9rem;">hello@royx.pk</li><li style="color:var(--text-muted);font-size:.9rem;">+92 300 000 0000</li></ul></div>
     </div>
-    <div class="footer-bottom"><div class="footer-copy">© 2026 <span>RoyX</span>. All rights reserved.</div></div>
+    <div class="footer-bottom"><div class="footer-copy">© 2026 <span>Surmeen</span>. All rights reserved.</div></div>
   </div>
 </footer>
 
@@ -197,7 +197,7 @@
 let promoDiscount = 0;
 
 function renderCartItems() {
-  const items = RoyXCart.getItems();
+  const items = SurmeenCart.getItems();
   const container = document.getElementById('cart-items-container');
   const emptyEl   = document.getElementById('cart-empty');
   const cartContent = document.getElementById('cart-content');
@@ -243,8 +243,8 @@ function renderCartItems() {
 }
 
 function updateSummary() {
-  const sub   = RoyXCart.subtotal();
-  const ship  = RoyXCart.shipping();
+  const sub   = SurmeenCart.subtotal();
+  const ship  = SurmeenCart.shipping();
   const disc  = Math.round(sub * promoDiscount);
   const total = sub + ship - disc;
   const remaining = Math.max(0, 10000 - sub);
@@ -269,7 +269,7 @@ function updateSummary() {
 }
 
 function changeQty(key, qty) {
-  RoyXCart.updateQty(key, qty);
+  SurmeenCart.updateQty(key, qty);
   renderCartItems();
 }
 
@@ -277,25 +277,25 @@ function removeItem(key) {
   const row = document.querySelector(`[data-key="${key}"]`);
   if (row && typeof gsap !== 'undefined') {
     gsap.to(row, { x: 60, opacity: 0, height: 0, padding: 0, duration: .4, ease: 'power2.in', onComplete() {
-      RoyXCart.remove(key);
+      SurmeenCart.remove(key);
       renderCartItems();
     }});
   } else {
-    RoyXCart.remove(key);
+    SurmeenCart.remove(key);
     renderCartItems();
   }
 }
 
 document.getElementById('clear-cart-btn')?.addEventListener('click', () => {
   if (confirm('Clear all items from cart?')) {
-    RoyXCart.clear();
+    SurmeenCart.clear();
     renderCartItems();
   }
 });
 
 document.getElementById('apply-promo')?.addEventListener('click', () => {
   const code = document.getElementById('promo-input')?.value;
-  const discount = RoyXCart.applyPromo(code);
+  const discount = SurmeenCart.applyPromo(code);
   const msgEl = document.getElementById('promo-msg');
   if (discount !== null) {
     promoDiscount = discount;

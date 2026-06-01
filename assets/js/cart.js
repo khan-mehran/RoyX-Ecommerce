@@ -2,7 +2,7 @@
    ROYX — CART SYSTEM (localStorage)
    ============================================================ */
 
-const RoyXCart = (() => {
+const SurmeenCart = (() => {
   const KEY = 'royx-cart';
   let items = [];
 
@@ -47,7 +47,7 @@ const RoyXCart = (() => {
   /* ---------- BADGE ---------- */
   function updateBadge() {
     document.querySelectorAll('.cart-badge').forEach(badge => {
-      const count = RoyXCart.count();
+      const count = SurmeenCart.count();
       badge.textContent = count;
       badge.style.display = count > 0 ? 'flex' : 'none';
 
@@ -144,40 +144,40 @@ const RoyXCart = (() => {
 
 /* ------- PRODUCT DATA ------- */
 const PRODUCTS = [
-  { id: 1,  name: 'RoyX Signature Classic',     category: 'premium',     price: 4500,  originalPrice: 8000,  rating: 4.8, reviews: 124, badge: 'SALE',    badgeClass: 'badge-sale',
+  { id: 1,  name: 'Surmeen Signature Classic',     category: 'premium',     price: 4500,  originalPrice: 8000,  rating: 4.8, reviews: 124, badge: 'SALE',    badgeClass: 'badge-sale',
     img: 'https://images.unsplash.com/photo-1523381210434-271e8be1f52b?w=600&h=750&fit=crop&q=80',
     imgAlt: 'https://images.unsplash.com/photo-1503341504253-dff4815485f1?w=600&h=750&fit=crop&q=80' },
-  { id: 2,  name: 'RoyX Elite Series',          category: 'limited',     price: 6500,  originalPrice: 12000, rating: 4.9, reviews: 89,  badge: 'NEW',     badgeClass: 'badge-new',
+  { id: 2,  name: 'Surmeen Elite Series',          category: 'limited',     price: 6500,  originalPrice: 12000, rating: 4.9, reviews: 89,  badge: 'NEW',     badgeClass: 'badge-new',
     img: 'https://images.unsplash.com/photo-1618354691373-d851c5c3a990?w=600&h=750&fit=crop&q=80',
     imgAlt: 'https://images.unsplash.com/photo-1562157873-818bc0726f68?w=600&h=750&fit=crop&q=80' },
-  { id: 3,  name: 'RoyX Heritage Collection',   category: 'classic',     price: 3500,  originalPrice: 6000,  rating: 4.7, reviews: 203, badge: 'SALE',    badgeClass: 'badge-sale',
+  { id: 3,  name: 'Surmeen Heritage Collection',   category: 'classic',     price: 3500,  originalPrice: 6000,  rating: 4.7, reviews: 203, badge: 'SALE',    badgeClass: 'badge-sale',
     img: 'https://images.unsplash.com/photo-1576566588028-4147f3842f27?w=600&h=750&fit=crop&q=80',
     imgAlt: 'https://images.unsplash.com/photo-1521572163474-6864f9cf17ab?w=600&h=750&fit=crop&q=80' },
-  { id: 4,  name: 'RoyX Combo Set Premium',     category: 'combo',       price: 8000,  originalPrice: 15000, rating: 5.0, reviews: 56,  badge: 'HOT',     badgeClass: 'badge-hot',
+  { id: 4,  name: 'Surmeen Combo Set Premium',     category: 'combo',       price: 8000,  originalPrice: 15000, rating: 5.0, reviews: 56,  badge: 'HOT',     badgeClass: 'badge-hot',
     img: 'https://images.unsplash.com/photo-1584370848010-d7fe6bc767ec?w=600&h=750&fit=crop&q=80',
     imgAlt: 'https://images.unsplash.com/photo-1591047139829-d91aecb6caea?w=600&h=750&fit=crop&q=80' },
-  { id: 5,  name: 'RoyX Limited Edition Black', category: 'limited',     price: 9500,  originalPrice: 18000, rating: 4.9, reviews: 42,  badge: 'LIMITED', badgeClass: 'badge-limited',
+  { id: 5,  name: 'Surmeen Limited Edition Black', category: 'limited',     price: 9500,  originalPrice: 18000, rating: 4.9, reviews: 42,  badge: 'LIMITED', badgeClass: 'badge-limited',
     img: 'https://images.unsplash.com/photo-1543087903-1ac2364a7672?w=600&h=750&fit=crop&q=80',
     imgAlt: 'https://images.unsplash.com/photo-1553062407-98eeb64c6a62?w=600&h=750&fit=crop&q=80' },
-  { id: 6,  name: 'RoyX Classic Series Pro',    category: 'classic',     price: 2800,  originalPrice: 5000,  rating: 4.6, reviews: 318, badge: 'SALE',    badgeClass: 'badge-sale',
+  { id: 6,  name: 'Surmeen Classic Series Pro',    category: 'classic',     price: 2800,  originalPrice: 5000,  rating: 4.6, reviews: 318, badge: 'SALE',    badgeClass: 'badge-sale',
     img: 'https://images.unsplash.com/photo-1521572163474-6864f9cf17ab?w=600&h=750&fit=crop&q=80',
     imgAlt: 'https://images.unsplash.com/photo-1523381210434-271e8be1f52b?w=600&h=750&fit=crop&q=80' },
-  { id: 7,  name: 'RoyX Seasonal Collection',   category: 'seasonal',    price: 3200,  originalPrice: 5500,  rating: 4.7, reviews: 175, badge: 'NEW',     badgeClass: 'badge-new',
+  { id: 7,  name: 'Surmeen Seasonal Collection',   category: 'seasonal',    price: 3200,  originalPrice: 5500,  rating: 4.7, reviews: 175, badge: 'NEW',     badgeClass: 'badge-new',
     img: 'https://images.unsplash.com/photo-1596755094514-f87e34085b2c?w=600&h=750&fit=crop&q=80',
     imgAlt: 'https://images.unsplash.com/photo-1618354691373-d851c5c3a990?w=600&h=750&fit=crop&q=80' },
-  { id: 8,  name: 'RoyX Accessories Bundle',    category: 'accessories', price: 1500,  originalPrice: 3000,  rating: 4.5, reviews: 256, badge: 'SALE',    badgeClass: 'badge-sale',
+  { id: 8,  name: 'Surmeen Accessories Bundle',    category: 'accessories', price: 1500,  originalPrice: 3000,  rating: 4.5, reviews: 256, badge: 'SALE',    badgeClass: 'badge-sale',
     img: 'https://images.unsplash.com/photo-1542291026-7eec264c27ff?w=600&h=750&fit=crop&q=80',
     imgAlt: 'https://images.unsplash.com/photo-1584370848010-d7fe6bc767ec?w=600&h=750&fit=crop&q=80' },
-  { id: 9,  name: 'RoyX Gold Edition',          category: 'premium',     price: 11000, originalPrice: 20000, rating: 5.0, reviews: 33,  badge: 'LIMITED', badgeClass: 'badge-limited',
+  { id: 9,  name: 'Surmeen Gold Edition',          category: 'premium',     price: 11000, originalPrice: 20000, rating: 5.0, reviews: 33,  badge: 'LIMITED', badgeClass: 'badge-limited',
     img: 'https://images.unsplash.com/photo-1614676471928-2ed0ad1061a4?w=600&h=750&fit=crop&q=80',
     imgAlt: 'https://images.unsplash.com/photo-1576566588028-4147f3842f27?w=600&h=750&fit=crop&q=80' },
-  { id: 10, name: 'RoyX Signature Blue',        category: 'premium',     price: 5200,  originalPrice: 9000,  rating: 4.8, reviews: 97,  badge: 'NEW',     badgeClass: 'badge-new',
+  { id: 10, name: 'Surmeen Signature Blue',        category: 'premium',     price: 5200,  originalPrice: 9000,  rating: 4.8, reviews: 97,  badge: 'NEW',     badgeClass: 'badge-new',
     img: 'https://images.unsplash.com/photo-1581655353564-df123a1eb820?w=600&h=750&fit=crop&q=80',
     imgAlt: 'https://images.unsplash.com/photo-1562157873-818bc0726f68?w=600&h=750&fit=crop&q=80' },
-  { id: 11, name: 'RoyX Essential Combo',       category: 'combo',       price: 5500,  originalPrice: 10000, rating: 4.7, reviews: 142, badge: 'HOT',     badgeClass: 'badge-hot',
+  { id: 11, name: 'Surmeen Essential Combo',       category: 'combo',       price: 5500,  originalPrice: 10000, rating: 4.7, reviews: 142, badge: 'HOT',     badgeClass: 'badge-hot',
     img: 'https://images.unsplash.com/photo-1591047139829-d91aecb6caea?w=600&h=750&fit=crop&q=80',
     imgAlt: 'https://images.unsplash.com/photo-1596755094514-f87e34085b2c?w=600&h=750&fit=crop&q=80' },
-  { id: 12, name: 'RoyX Winter Collection',     category: 'seasonal',    price: 4200,  originalPrice: 7500,  rating: 4.6, reviews: 88,  badge: 'NEW',     badgeClass: 'badge-new',
+  { id: 12, name: 'Surmeen Winter Collection',     category: 'seasonal',    price: 4200,  originalPrice: 7500,  rating: 4.6, reviews: 88,  badge: 'NEW',     badgeClass: 'badge-new',
     img: 'https://images.unsplash.com/photo-1598033129183-c4f50c736f10?w=600&h=750&fit=crop&q=80',
     imgAlt: 'https://images.unsplash.com/photo-1543087903-1ac2364a7672?w=600&h=750&fit=crop&q=80' },
 ];
@@ -198,7 +198,7 @@ function renderProductCard(p) {
       <img class="product-img" src="${p.img}" alt="${p.name}" />
       <img class="product-img-hover" src="${p.imgAlt}" alt="${p.name} alt" />
       <span class="product-badge ${p.badgeClass}">${p.badge}</span>
-      <button class="product-wishlist ${RoyXCart.isWishlisted(p.id) ? 'active' : ''}" data-id="${p.id}" aria-label="Wishlist">
+      <button class="product-wishlist ${SurmeenCart.isWishlisted(p.id) ? 'active' : ''}" data-id="${p.id}" aria-label="Wishlist">
         <i class="fas fa-heart"></i>
       </button>
       <div class="quick-view-btn" data-id="${p.id}">Quick View &nbsp;↗</div>
@@ -278,7 +278,7 @@ function attachCardListeners(container) {
       e.stopPropagation();
       const id = parseInt(btn.getAttribute('data-id'));
       const product = PRODUCTS.find(p => p.id === id);
-      if (product) RoyXCart.add(product);
+      if (product) SurmeenCart.add(product);
     });
   });
 
@@ -289,7 +289,7 @@ function attachCardListeners(container) {
       const id = parseInt(btn.getAttribute('data-id'));
       const product = PRODUCTS.find(p => p.id === id);
       if (product) {
-        const added = RoyXCart.addToWishlist(product);
+        const added = SurmeenCart.addToWishlist(product);
         btn.classList.toggle('active', added);
       }
     });

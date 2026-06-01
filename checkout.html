@@ -3,7 +3,7 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Checkout — RoyX</title>
+  <title>Checkout — Surmeen</title>
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Raleway:wght@300;400;500;600;700;800;900&family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet" />
@@ -23,7 +23,7 @@
 
 <nav id="navbar">
   <div class="container nav-inner">
-    <a href="index.html" class="nav-logo">RoyX</a>
+    <a href="index.html" class="nav-logo">Surmeen</a>
     <div style="display:flex;align-items:center;gap:24px;color:var(--text-muted);font-size:.85rem;">
       <span><i class="fas fa-lock" style="color:var(--neon);margin-right:6px;"></i>Secure Checkout</span>
       <span style="display:flex;gap:6px;">
@@ -202,7 +202,7 @@
 <script>
 // Render order summary
 function renderCheckoutSummary() {
-  const items = RoyXCart.getItems();
+  const items = SurmeenCart.getItems();
   const container = document.getElementById('checkout-items');
 
   if (!items.length) {
@@ -223,12 +223,12 @@ function renderCheckoutSummary() {
     </div>
   `).join('');
 
-  document.getElementById('co-subtotal').textContent = `Rs. ${RoyXCart.subtotal().toLocaleString()}`;
-  const ship = RoyXCart.shipping();
+  document.getElementById('co-subtotal').textContent = `Rs. ${SurmeenCart.subtotal().toLocaleString()}`;
+  const ship = SurmeenCart.shipping();
   const shipEl = document.getElementById('co-shipping');
   shipEl.textContent = ship === 0 ? 'FREE' : `Rs. ${ship}`;
   shipEl.style.color = ship === 0 ? '#38EF7D' : 'var(--text-muted)';
-  document.getElementById('co-total').textContent = `Rs. ${RoyXCart.total().toLocaleString()}`;
+  document.getElementById('co-total').textContent = `Rs. ${SurmeenCart.total().toLocaleString()}`;
 }
 
 renderCheckoutSummary();
@@ -279,14 +279,14 @@ document.getElementById('checkout-form').addEventListener('submit', async functi
       province: document.getElementById('province').value,
       notes: document.getElementById('notes').value
     },
-    items: RoyXCart.getItems(),
-    subtotal: RoyXCart.subtotal(),
-    shipping: RoyXCart.shipping(),
-    total: RoyXCart.total(),
+    items: SurmeenCart.getItems(),
+    subtotal: SurmeenCart.subtotal(),
+    shipping: SurmeenCart.shipping(),
+    total: SurmeenCart.total(),
     payment
   });
 
-  RoyXCart.clear();
+  SurmeenCart.clear();
 
   document.getElementById('checkout-layout').style.display = 'none';
   const success = document.getElementById('order-success');

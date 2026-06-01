@@ -322,7 +322,7 @@ document.addEventListener('DOMContentLoaded', () => {
   initGallery();
 
   // Cart
-  if (typeof RoyXCart !== 'undefined') RoyXCart.init();
+  if (typeof SurmeenCart !== 'undefined') SurmeenCart.init();
 
   // Product grids
   if (typeof initProductGrids !== 'undefined') initProductGrids();
@@ -335,7 +335,7 @@ document.addEventListener('DOMContentLoaded', () => {
   }
 
   // GSAP animations
-  if (typeof RoyXAnimations !== 'undefined') {
-    RoyXAnimations.init();
+  if (typeof SurmeenAnimations !== 'undefined') {
+    SurmeenAnimations.init();
   }
 });

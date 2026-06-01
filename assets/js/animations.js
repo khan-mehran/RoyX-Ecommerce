@@ -3,7 +3,7 @@
    ScrollTrigger · Hero · Marquee · Counter · Parallax
    ============================================================ */
 
-const RoyXAnimations = (() => {
+const SurmeenAnimations = (() => {
 
   /* ------- HERO ENTRANCE ------- */
   function heroEntrance() {
@@ -59,11 +59,11 @@ const RoyXAnimations = (() => {
   function staggerGrids() {
     if (typeof gsap === 'undefined') return;
 
-    // Only y-transform — no opacity:0 so images/cards are always visible
+    // Fade-in only — no y movement so all cards appear at the same position
     gsap.utils.toArray('.stagger-grid').forEach(grid => {
       gsap.from(grid.children, {
         scrollTrigger: { trigger: grid, start: 'top 92%', toggleActions: 'play none none none' },
-        y: 30, stagger: 0.07, duration: 0.55, ease: 'power2.out'
+        opacity: 0, stagger: 0.06, duration: 0.5, ease: 'power1.out'
       });
     });
 
